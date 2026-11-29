@@ -2,6 +2,8 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](contenido/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c.md) → https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c
+- [precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto](contenido/precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto.md) → https://re.bercovich.com/articulos/precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto
 - [cuanto-cobra-un-escribano-en-caba-en-2026-honorarios-aranceles](contenido/cuanto-cobra-un-escribano-en-caba-en-2026-honorarios-aranceles.md) → https://re.bercovich.com/articulos/cuanto-cobra-un-escribano-en-caba-en-2026-honorarios-aranceles
 - [cuanto-vale-mi-local-comercial-en-caba-en-2026-como-tasarlo-pas](contenido/cuanto-vale-mi-local-comercial-en-caba-en-2026-como-tasarlo-pas.md) → https://re.bercovich.com/articulos/cuanto-vale-mi-local-comercial-en-caba-en-2026-como-tasarlo-pas
 - [impuesto-de-sellos-en-caba-2026-cuanto-pagas-al-escriturar-y-cua](contenido/impuesto-de-sellos-en-caba-2026-cuanto-pagas-al-escriturar-y-cua.md) → https://re.bercovich.com/articulos/impuesto-de-sellos-en-caba-2026-cuanto-pagas-al-escriturar-y-cua
