@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/que-signif
 > Publicado originalmente en [https://re.bercovich.com/articulos/que-significa-comprar-un-departamento-en-pozo-caba-boleto-y-escr](https://re.bercovich.com/articulos/que-significa-comprar-un-departamento-en-pozo-caba-boleto-y-escr)
 # Qué significa comprar un departamento en pozo: CABA, boleto y escritura
 
-Comprar un departamento en pozo implica adquirir un espacio sin finalizar su obra. En CABA, esta transacción incluye firmar un boleto con el constructor y una escritura pública con escribano al terminar la obra.
+Comprar en pozo es adquirir una unidad todavía en construcción a través de una inmobiliaria o constructora. La operación se cierra en dos pasos: primero el boleto, que fija precio, plazos y características, y al terminar la obra la escritura pública con escribano. Ofrece ventajas de personalización, pero también riesgos a evaluar.
 
 ## Qué significa comprar un departamento en pozo
 
