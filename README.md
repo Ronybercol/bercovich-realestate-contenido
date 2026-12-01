@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades](contenido/departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades.md) → https://re.bercovich.com/articulos/departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades
 - [locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial](contenido/locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial.md) → https://re.bercovich.com/articulos/locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial
 - [valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](contenido/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c.md) → https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c
 - [precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto](contenido/precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto.md) → https://re.bercovich.com/articulos/precio-del-m-de-un-local-comercial-en-venta-en-caba-2026-cuanto
