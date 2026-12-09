@@ -2,7 +2,7 @@
 title: "PH o departamento en CABA: diferencias legales, de expensas y de reventa antes de comprar en 2026"
 canonical: "https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r"
 category: "mercado"
-date: "2026-08-18"
+date: "2026-12-09"
 robots: "index, follow"
 source: "Bercovich Real Estate — https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r"
 ---
@@ -10,124 +10,181 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/ph-o-depar
 > Publicado originalmente en [https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r](https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r)
 # PH o departamento en CABA: diferencias legales, de expensas y de reventa antes de comprar en 2026
 
-PH y departamento en CABA son los dos propiedad horizontal: la diferencia real está en el consorcio, las expensas y la reventa. El PH suele tener administración más simple y partes comunes compartidas; el departamento, consorcio estructurado y amenities. Revisá reglamento y expensas con inmobiliaria y escribano antes de comprar.
+Un PH y un departamento son legalmente lo mismo: unidades funcionales bajo el régimen de propiedad horizontal del Código Civil y Comercial, con reglamento inscripto, partes privativas y comunes, consorcio y expensas según porcentaje. La diferencia es de tipología: el PH suele tener pocas unidades, acceso por pasillo, sin portería ni amenities y con patio o terraza propios.
 
-## Diferencia ph y departamento argentina: qué es un PH y qué cambia en CABA
+## ¿Qué es un PH y en qué se diferencia de un departamento en CABA?
 
-Cuando comparás **ph y departamento en Argentina**, la diferencia clave es esta: un **PH** es una **propiedad horizontal** en la que tu unidad funcional convive con partes comunes y, muchas veces, con una lógica de circulación y uso más compartida; un **departamento** en CABA también es una unidad funcional bajo propiedad horizontal, pero suele estar inserto en un edificio con administración y mantenimiento más centralizados. En ambos casos hay un régimen legal común, pero cambia la forma en que se organiza el consorcio, el uso de los espacios comunes y la dinámica de gastos y decisiones.
+Un PH y un departamento son, legalmente, lo mismo: unidades funcionales regidas por el régimen de propiedad horizontal del Código Civil y Comercial. La diferencia está en la tipología. El PH suele estar en edificios bajos con pocas unidades, sin portería ni amenities, muchas veces con acceso por pasillo y con patio o terraza de uso propio.
 
-En términos prácticos, esto es lo que tenés que mirar:
+En la práctica del mercado porteño, "PH" funciona como una etiqueta comercial más que como una categoría jurídica distinta. Tanto el PH como el departamento en torre tienen un reglamento de propiedad horizontal inscripto, partes privativas (tu unidad) y partes comunes (estructura, terreno, pasillos, techos). En los dos casos hay un consorcio, y las expensas se distribuyen según el porcentaje que el reglamento asigna a cada unidad. Lo que cambia es cómo se vive y cómo se administra ese régimen.
 
-| Aspecto | PH | Departamento en CABA |
-|---|---|---|
-| Unidad funcional | Independiente dentro de un conjunto de unidades | Independiente dentro de un edificio |
-| Partes comunes | Puede incluir pasillos, patios, entradas o terrazas compartidas | Suele concentrarse en hall, escaleras, ascensor, amenities y demás áreas comunes |
-| Administración | Puede ser más simple o más acotada según el complejo | Generalmente hay consorcio y administración más estructurada |
-| Régimen legal | Propiedad horizontal, con reglamento y partes comunes | Propiedad horizontal, con reglamento y consorcio |
-
-La diferencia no está en si “tiene escritura o no” —en ambos casos la operación se instrumenta con escribano y documentación registral— sino en cómo se reparte el uso de lo común y cómo funciona la administración. En CABA, eso impacta directo en la experiencia de vivir, en los gastos y en la reventa: no es lo mismo evaluar un PH con circulación más independiente que un departamento dentro de un consorcio con más servicios y reglas.
-
-Si estás por comprar, conviene leer con atención el reglamento de copropiedad, las expensas, el estado de las partes comunes y qué tan clara está la delimitación entre lo exclusivo y lo compartido. Ahí suele estar la diferencia real entre una buena compra y un problema futuro.
-
-## Reglamento de copropiedad PH, consorcio y expensas: cómo impactan en la compra
-
-El reglamento de copropiedad es el primer filtro serio antes de ofertar. Ahí vas a ver qué partes son comunes, qué uso tiene la unidad, qué prohibiciones existen y cómo se toman las decisiones del consorcio. En un PH, además, conviene leer si hay restricciones sobre ampliaciones, cerramientos, terrazas, mascotas, alquiler temporario o actividades profesionales. Si el reglamento está desactualizado o es ambiguo, la compra se vuelve más incierta: después podés encontrarte con conflictos entre vecinos, observaciones del escribano o limitaciones de uso que no estaban claras al visitar la propiedad.
-
-| Qué revisar | Por qué importa |
-|---|---|
-| Reglamento de copropiedad | Define derechos, límites y usos permitidos |
-| Existencia de consorcio | Indica si hay administración formal y decisiones organizadas |
-| Liquidación de expensas | Te muestra si los gastos están bien discriminados |
-| Deudas y juicios | Pueden complicar la escritura o generar costos posteriores |
-
-Si hay consorcio constituido, la operación suele ser más previsible: hay administrador, expensas con mayor trazabilidad y una estructura clara para resolver gastos comunes. Si no lo hay, muchas veces la gestión queda más informal y eso puede traducirse en pagos irregulares, falta de reservas, conflictos por mantenimiento o documentación incompleta. No es un problema automático, pero sí una señal para revisar con más cuidado.
-
-Las expensas también pesan en la decisión. No mires solo el monto total: pedí la liquidación detallada para identificar qué parte corresponde a mantenimiento, reparaciones, servicios y fondos extraordinarios. En un PH, es importante entender si los gastos comunes se reparten por porcentajes fijos o por acuerdos de hecho entre unidades. Esa diferencia puede hacer que una unidad parezca barata de mantener y después te enfrente a ajustes inesperados.
-
-Antes de ofertar, pedí siempre reglamento, últimas expensas, estado de deuda, actas si las hay y datos del administrador o consorcistas. En CABA, esas señales te dicen bastante más sobre la calidad real de la compra que una visita rápida o una foto linda.
-
-## PH o departamento: ventajas y desventajas para quien compra en Capital Federal
-
-Comprar un PH o un departamento en Capital Federal no es solo una cuestión de metros: cambia mucho la experiencia de uso y el costo de sostener la propiedad. En términos prácticos, el PH suele seducir por más independencia, menos circulación compartida y, muchas veces, una relación más simple con el uso cotidiano. El departamento, en cambio, te da más estandarización, reglas más claras y una dinámica de consorcio que puede ordenar mejor el edificio.
+## Rasgos típicos de cada tipología
 
 | Aspecto | PH | Departamento |
 |---|---|---|
-| Privacidad | Suele ser mayor, con menos vecinos inmediatos | Menor, por muros, pasillos y áreas comunes |
-| Mantenimiento | Más a cargo tuyo | Más distribuido vía consorcio |
-| Obras | Puede ser más flexible, pero depende del reglamento y de la estructura | Suele haber más restricciones y coordinación |
-| Uso | Más adaptable para ciertos perfiles | Más previsible para vivienda o inversión tradicional |
-| Costos recurrentes | Puede tener menos expensas, pero más gastos propios | Expensas más visibles y permanentes |
+| Cantidad de unidades | Pocas, a menudo entre 2 y 6 | Desde varias hasta cientos |
+| Altura del edificio | Baja, casas antiguas subdivididas | Edificios en altura |
+| Acceso | Frecuentemente por pasillo compartido | Hall de entrada, ascensor |
+| Portería y amenities | Generalmente no tiene | Puede tener portería, SUM, pileta, gimnasio |
+| Espacios propios | Patio, terraza o fondo de uso exclusivo | Balcón, en algunos casos |
+| Administración | Muchas veces informal, entre vecinos | Administrador profesional |
 
-Si buscás vivir con menos ruido y más control sobre tu unidad, el PH suele ganar. Si priorizás previsibilidad, servicios comunes y una lógica de edificio más estándar, el departamento suele ser más cómodo. Para un comprador-inversor, eso también importa: un departamento medio en CABA cotiza en USD 131.000 (40 m²) (julio 2026, Zonaprop — Index CABA) y muestra una rentabilidad bruta anual de 5,76% (julio 2026, Zonaprop — Index CABA), pero eso no reemplaza evaluar expensas, estado general y perfil del inquilino.
+Antes de enamorarte de un patio o una terraza, revisá en el reglamento si ese espacio es **propio** o **común de uso exclusivo**. No es lo mismo: si es común de uso exclusivo, podés usarlo, pero no siempre podés modificarlo, techarlo ni ampliar sobre él sin el acuerdo del consorcio.
 
-También tené presente el costo de entrada: el impuesto de sellos en CABA es 2,7% (junio 2026, AGIP), con exención para vivienda única de uso permanente hasta el tope vigente. En un mercado donde el precio publicado del m² está en USD 2.471/m² (julio 2026, Zonaprop — Index CABA), la elección entre PH y departamento conviene hacerla mirando uso, mantenimiento y reventa, no solo el precio de publicación.
+Por eso conviene que la operación la acompañen una inmobiliaria matriculada y un escribano desde el inicio. Así se verifican el reglamento, los planos aprobados y el estado del consorcio antes de firmar cualquier reserva.
 
-## Reventa de un PH en CABA: liquidez, demanda y atributos que más pesan
+## Reglamento de copropiedad en un PH: qué revisar antes de firmar
 
-En reventa, un PH en CABA puede ser muy atractivo, pero no siempre es tan líquido como un departamento estándar. La diferencia la marca menos la etiqueta “PH” que la combinación entre ubicación, documentación y estado general. En un mercado donde el precio publicado del m² en venta en CABA fue de USD 2.471/m² (julio 2026, Zonaprop — Index CABA), la salida futura de tu unidad depende de cuánto se acerque a lo que el comprador percibe como “fácil de habitar y fácil de financiar”.
+El reglamento de copropiedad y el plano de subdivisión son los documentos que definen qué comprás realmente en un PH. La publicación, las fotos y lo que te cuenta el vendedor no alcanzan: lo que vale es lo que está inscripto. Antes de comprometer dinero, revisá estos puntos:
 
-Para pensar la reventa de un PH, priorizá estos atributos:
+- **Partes propias y partes comunes.** El plano de subdivisión indica qué superficie es exclusiva de tu unidad y cuál es común. En muchos PH, el pasillo de acceso, los muros medianeros o el techo son comunes aunque parezcan "tuyos".
+- **Uso exclusivo de patios y terrazas.** Un patio o una terraza pueden ser comunes de uso exclusivo. Podés usarlos, pero no te pertenecen como parte propia, y el reglamento puede limitar lo que hagas en ellos, como techarlos, cerrarlos o poner una pileta.
+- **Porcentuales.** Cada unidad tiene un porcentaje sobre el total del inmueble. Ese número define cuánto aportás en gastos comunes y reparaciones, y cuánto pesa tu voto en las decisiones.
+- **Prohibiciones.** Fijate si hay restricciones de destino, como uso profesional o comercial, tenencia de animales, alquiler temporario o modificaciones de fachada.
+- **Ampliaciones.** Verificá si el reglamento permite construir sobre espacios comunes o de uso exclusivo y qué consentimiento exige de los demás copropietarios.
 
-| Atributo | Por qué pesa en la reventa |
-|---|---|
-| Documentación prolija | Reduce fricciones en escribanía y acelera decisiones |
-| Instalaciones y mantenimiento visibles | Menos dudas sobre arreglos caros o diferidos |
-| Acceso claro y circulación simple | Mejora la demanda entre familias y parejas |
-| Buena luz, patio o terraza aprovechable | Suma diferencial frente a unidades más convencionales |
-| Régimen claro sobre expensas y uso común | Evita conflictos que espanten compradores |
+**El riesgo de lo no registrado**
 
-Lo que más complica la salida no es solo el estado edilicio, sino la incertidumbre legal. Si el PH tiene planos desactualizados, ampliaciones no regularizadas, diferencias entre lo declarado y lo construido, o conflictos por sectores de uso compartido, vas a encontrar más fricción en la negociación. También pesan mucho los arreglos pendientes en techos, medianeras, cañerías o humedad: en un PH, esos temas suelen verse rápido y el comprador los descuenta fuerte.
+El problema más frecuente en PH antiguos son las construcciones que no figuran en planos: un ambiente agregado en la terraza, un patio techado o una cocina ampliada. Esos metros no están inscriptos, pueden generar conflictos con los otros propietarios y complican la escritura, el financiamiento y la reventa. Si pagás por metros que el plano no reconoce, el riesgo lo asumís vos.
 
-Frente a un departamento, el PH puede destacarse por tener menos dependencia de un consorcio grande y por ofrecer una sensación de casa propia. Pero, a la hora de revender, el mercado suele premiar la previsibilidad. Si la unidad está ordenada, bien mantenida y con papeles consistentes, la salida mejora; si no, la negociación se alarga y el universo de interesados se achica.
+**Por qué verificar antes de la reserva**
 
-Como referencia de mercado, el precio publicado del m² en CABA mostró una variación mensual de +0,1% en julio (julio 2026, Zonaprop — Index CABA) y una variación interanual de +1,3% en 12 meses (julio 2026, Zonaprop — Index CABA), con 60% de los barrios registrando suba mensual (julio 2026, Zonaprop — Index CABA). Para una compra-inversión, eso refuerza una idea simple: el PH se revende mejor cuando no obliga al comprador a asumir riesgos ocultos.
+La reserva ya implica un compromiso económico. Por eso conviene que la inmobiliaria reúna desde el inicio el reglamento, los planos aprobados y la documentación de la unidad, y que contraste la superficie publicada con la registrada. El escribano, por su parte, estudia los títulos, confirma que lo que se vende coincide con lo inscripto y detecta restricciones o deudas. Trabajar con ambos profesionales antes de firmar te permite negociar o desistir con información completa, y no descubrir el problema cuando ya pusiste la seña.
 
-## Checklist legal y operativo antes de ofertar en CABA
+## Expensas en un PH versus un departamento: cuánto y por qué cambian
 
-Antes de ofertar en CABA, pedile a la inmobiliaria y al escribano una revisión completa del inmueble y del consorcio. En un PH o en un departamento, el problema no suele estar en lo que ves en la visita, sino en lo que quedó mal documentado o directamente no figura.
+En un departamento, las expensas financian una estructura de servicios que en un PH directamente no existe. Por eso la diferencia entre ambas tipologías no es solo de monto: es de lógica. En el edificio pagás una administración profesional que gestiona gastos fijos y recurrentes. En el PH, en cambio, lo común se reduce a pocas partes compartidas y los gastos aparecen cuando algo se rompe.
 
-### Checklist legal y operativo
+| Concepto | Departamento en edificio | PH |
+|---|---|---|
+| Portería o encargado | Habitual, con sueldo y cargas sociales | Poco frecuente |
+| Ascensores | Mantenimiento mensual y controles obligatorios | En general no hay |
+| Amenities (pileta, SUM, gimnasio) | Suman costo fijo | Raramente existen |
+| Administración | Administrador matriculado | Muchas veces la resuelven los propios vecinos |
+| Expensas ordinarias | Fijas y periódicas | Bajas o inexistentes |
+| Arreglos comunes | Fondo de reserva y decisión en asamblea | Se acuerdan caso por caso entre pocos propietarios |
 
-| Punto a revisar | Qué deberías pedir o verificar |
-|---|---|
-| Título y antecedentes | Informe de dominio y de inhibiciones; que el titular coincida con quien firma |
-| Reglamento | Copia del reglamento de copropiedad y, si existe, sus modificaciones |
-| Estado de expensas | Últimos comprobantes y detalle de deuda, juicios o morosidad |
-| Planos y superficies | Coincidencia entre lo construido, lo escriturado y lo declarado |
-| Mejoras no declaradas | Que esté claro si hay ampliaciones, cerramientos o terrazas incorporadas |
-| Consorcio | Actas recientes, administrador vigente y situación de obras o conflictos |
-| Servicios y cargas | Débitos, deudas, tasas y cualquier gravamen que afecte la operación |
+### Lo barato del PH tiene una contracara
 
-En PH, prestá especial atención a mejoras no declaradas: un patio cubierto, una terraza cerrada o una ampliación sin respaldo técnico pueden complicarte la escritura, el seguro y la reventa. Si hay diferencias entre lo que ves y lo que figura en papeles, no lo des por sentado: pedí que se aclare antes de ofertar.
+Que no pagues expensas todos los meses no significa que no haya gastos comunes. Techos, terrazas compartidas, cañerías troncales, desagües, medianeras y el pasillo de acceso siguen siendo responsabilidad conjunta. La diferencia es que, en lugar de repartirse entre decenas de unidades, se dividen entre dos, tres o cuatro vecinos, según los porcentajes que fije el reglamento.
 
-En departamento, además, mirá si el consorcio está ordenado. Expensas atrasadas, juicios, obras votadas y administración débil no siempre frenan la compra, pero sí cambian el riesgo que asumís. También conviene leer el reglamento con foco en destinos permitidos, mascotas, uso de espacios comunes y restricciones a reformas.
+Eso genera dos riesgos concretos:
 
-Como contexto de mercado, el precio publicado del m² en CABA está en USD 2.471/m² (julio 2026, Zonaprop — Index CABA), con una variación mensual de +0,1% (julio 2026, Zonaprop — Index CABA). Eso no reemplaza la due diligence: antes de firmar, el valor real de tu compra depende de que el legajo esté limpio y la documentación, completa.
+- **Gastos grandes y de golpe.** Una filtración en el techo o el recambio de una cañería no se diluye en una expensa mensual: cae entero sobre pocas unidades.
+- **Conflictos de convivencia.** Si un vecino no quiere o no puede pagar su parte, la obra se frena. Con tan pocos propietarios no hay mayorías cómodas, y una sola negativa alcanza para trabar decisiones.
 
-## Preguntas frecuentes sobre diferencia ph y departamento argentina
+### Qué hacer antes de avanzar
 
-No siempre. En un PH suele haber menos amenities y menos servicios comunes que en un edificio, pero eso no significa automáticamente expensas más bajas. Depende del reglamento, del mantenimiento compartido, de si hay encargado, consorcio activo y de las partes comunes reales. Antes de ofertar, pedí el detalle de gastos y revisá qué cubren.
+- Preguntá si hay arreglos comunes pendientes o reclamos por humedad entre unidades.
+- Pedí a la inmobiliaria que averigüe cómo se resolvieron las últimas reparaciones compartidas.
+- En un departamento, solicitá las últimas liquidaciones de expensas y el estado del fondo de reserva. Así podés ver si hay expensas extraordinarias aprobadas.
+- Consultá con el escribano si existen deudas por gastos comunes que puedan afectar la operación.
 
-**¿Es más fácil vender un PH que un departamento?**  
-No necesariamente. En CABA, la reventa depende mucho de la ubicación, del estado general, de si tiene patio o terraza aprovechable y de la claridad documental. Un departamento suele tener un mercado más amplio por demanda más homogénea, mientras que un PH puede destacar por atributos diferenciales, pero también exigir más tiempo de exposición si tiene temas pendientes de regularización.
+## ¿Conviene comprar un PH o un departamento en 2026?
 
-**¿Qué problemas legales aparecen con más frecuencia en un PH?**  
-Los más comunes son: diferencias entre lo construido y lo que figura en planos, ampliaciones no registradas, falta de actualización del reglamento y conflictos por uso de espacios comunes. Por eso conviene revisar escritura, planos, reglamento de copropiedad y antecedentes de obras antes de avanzar con inmobiliaria y escribano.
+La respuesta corta: depende de tu perfil y de cómo vas a financiar la compra. No hay una opción mejor en abstracto. Hay una que encaja mejor con tu forma de vivir y con tu capacidad de pago.
 
-**¿Cuándo puede convenirte más un PH?**  
-Si priorizás independencia, menor convivencia con vecinos y valorás patio, terraza o entrada propia, un PH puede ser una buena opción. También suele resultar atractivo si buscás una vivienda con potencial de uso más flexible, siempre que la documentación esté prolija.
+| Factor | PH | Departamento |
+|---|---|---|
+| Espacio exterior | Suele tener patio o terraza propia | Balcón, si lo tiene |
+| Metros | Ambientes generalmente más amplios | Plantas más compactas y estandarizadas |
+| Seguridad | Acceso más expuesto, sin portería | Portero, cámaras o control de acceso, según el edificio |
+| Mantenimiento | Muchas reparaciones dependen de vos | Se resuelve vía consorcio y administración |
+| Crédito y tasación | Puede requerir más análisis: antigüedad, estado y documentación | Tasación bancaria más estandarizada |
 
-**¿Cuándo puede convenirte más un departamento?**  
-Si querés una operatoria más estandarizada, mayor liquidez relativa y menos riesgo de sorpresas legales o edilicias, el departamento suele ser más simple de evaluar. En el mercado actual de CABA, con un precio medio de USD 2.471/m² (julio 2026, Zonaprop — Index CABA), la comparación real pasa menos por el rótulo y más por estado, papeles y expensas.
+**El PH te conviene si** priorizás vivir como en una casa dentro de la ciudad. Por ejemplo, si tenés mascotas, chicos o trabajás desde tu hogar y valorás un espacio al aire libre. Tenés que estar dispuesto a ocuparte del mantenimiento: humedad, techos, desagües.
+
+**El departamento te conviene si** buscás previsibilidad, servicios centralizados y una reventa más líquida. Para dimensionar el mercado, un dos ambientes medio de 50 m² ronda los USD 132.000 (octubre 2026, Zonaprop — Index CABA). El m² usado de 2 ambientes promedia USD 2.343 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop).
+
+Si vas a comprar con **crédito hipotecario**, el banco tasará la unidad y financiará según ese valor, no según el precio publicado. En un PH antiguo, el estado edilicio y la documentación de la subdivisión pesan mucho en ese resultado. Pedí la tasación antes de comprometerte con una seña.
+
+Sumá también los gastos de escrituración. En una compra de USD 120.000 que no sea vivienda única, van de ARS 7.995.350 a ARS 8.672.510, entre 4 % y 4,4 % del precio (noviembre 2026, Calculadora de gastos de escrituración de Bercovich). Si es tu vivienda única, bajan a ARS 5.322.350 a ARS 5.999.510, porque Sellos queda exento (noviembre 2026, misma fuente).
+
+Antes de decidir, evaluá la operación con un **asesor inmobiliario matriculado**. Te ayuda a comparar unidades reales, verificar la documentación del PH, anticipar la tasación bancaria y coordinar con el escribano una compra segura.
+
+## Reventa de un PH en CABA: liquidez, tasación y documentación
+
+Vender un PH en CABA puede llevar más trabajo que vender un departamento en edificio, aunque esté bien ubicado y tenga patio o terraza. La razón está menos en el inmueble y más en el comprador: el universo de interesados es más acotado y cada uno revisa con lupa aspectos que en un edificio se dan por resueltos. Por eso conviene que pienses en la reventa desde el momento en que comprás.
+
+### Factores que pesan en la reventa
+
+- **Demanda más específica.** El PH atrae a quien busca espacio exterior, menos unidades y expensas bajas o inexistentes. Es un público fiel, pero menos masivo, y eso puede alargar los plazos de venta frente a un departamento estándar.
+- **Planos y reglamento en regla.** Las ampliaciones sin declarar, los patios techados o las terrazas usadas como propias sin estar asignadas en el reglamento traban la escritura y obligan a negociar el precio a la baja.
+- **Aptitud para crédito hipotecario.** Si la unidad no está correctamente subdividida o tiene diferencias entre lo construido y lo aprobado, el banco puede rechazar la tasación. Eso deja afuera a todos los compradores que dependen de financiación.
+- **Estado del pasillo y partes comunes.** Un pasillo con humedad, un frente deteriorado o unas instalaciones compartidas sin mantenimiento impactan en la primera visita y en la tasación.
+
+### Tasación con referencias concretas
+
+Para fijar un precio realista, la inmobiliaria compara tu PH con operaciones y publicaciones de la zona. Como marco general, el m² publicado en venta en CABA fue de USD 2.493 (octubre 2026, Zonaprop — Index CABA). Sobre esa base se ajustan las particularidades del PH: el metraje descubierto, la cantidad de unidades, la posición en el lote y la situación documental.
+
+### Por qué vender con inmobiliaria y escribano
+
+La inmobiliaria tasa con criterio de mercado, detecta antes de publicar los problemas de planos o de reglamento y filtra a los compradores con capacidad real de compra o con crédito preaprobado. El escribano, por su parte, estudia los títulos, verifica el reglamento y la deuda de cada unidad y da seguridad jurídica a la escritura.
+
+Esa combinación evita las sorpresas que hacen caer una operación a último momento. También sostiene el valor de tu PH, porque el comprador paga mejor cuando la documentación ya está ordenada y verificada por profesionales.
+
+## Un ejemplo con números: gastos de escrituración al comprar un PH o un departamento
+
+Para ver cuánto te cuesta escriturar, tomemos una compra de USD 120.000 en CABA, con el dólar a ARS 1.650. Ese valor queda en el rango de un dos ambientes medio, que cotiza USD 132.000 por 50 m² (octubre 2026, Zonaprop — Index CABA). Puede ser tanto un PH como un departamento en edificio. Para el cálculo no hay diferencia, porque los gastos de escrituración dependen del precio de la operación y de tu situación como comprador, no de la tipología.
+
+Con la [calculadora de gastos de escrituración de Bercovich](https://re.bercovich.com/herramientas/gastos-de-escrituracion) podés reproducir estos dos escenarios:
+
+| Escenario (compra USD 120.000, dólar ARS 1.650) | Gastos a cargo del comprador | % del precio | Impuesto de sellos | Fuente y fecha (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+|---|---|---|---|---|
+| Compra general | ARS 7.995.350 a ARS 8.672.510 | 4 % a 4,4 % | ARS 2.673.000 | Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos), noviembre 2026 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Vivienda única | ARS 5.322.350 a ARS 5.999.510 | 2,7 % a 3 % | Exento | Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos), noviembre 2026 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+
+Los dos montos son orientativos. La diferencia entre ambos escenarios sale casi entera del impuesto de sellos, que en CABA es del 2,7 %. Si el inmueble va a ser tu vivienda única de uso permanente y el valor no supera el tope vigente, quedás exento (junio 2026, AGIP). Para un PH y un departamento del mismo precio, la cuenta da igual.
+
+Antes de reservar, tené en cuenta estos puntos:
+
+- **Confirmá si encuadrás como vivienda única.** Es la variable que más mueve el total. Consultalo con el escribano antes de firmar el boleto.
+- **Usá el precio real de la operación.** Los gastos se calculan sobre ese valor, sin importar si se trata de un PH o de un departamento.
+- **Pedí el presupuesto formal de la escribanía.** La calculadora te da un rango orientativo, y el número definitivo lo cierra el escribano según la operación concreta.
+- **Sumá aparte los honorarios de la inmobiliaria.** Ese trabajo cubre la tasación, la verificación documental y la coordinación con la escribanía, que en un PH incluye revisar el reglamento de copropiedad.
+
+Con este número podés armar el presupuesto total de la compra sin sorpresas.
+
+## Preguntas frecuentes sobre PH y departamentos
+
+PH es la sigla de "propiedad horizontal", el régimen legal que regula los inmuebles divididos en unidades con partes propias y partes comunes. Un departamento en un edificio también está bajo propiedad horizontal. En la jerga del mercado porteño, sin embargo, "PH" se usa para las unidades de pocas viviendas, generalmente sin ascensor ni encargado, con acceso por pasillo y muchas veces con patio o terraza.
+
+**¿Un PH paga expensas?**
+Sí, aunque suelen ser bajas o informales. Como cualquier unidad en propiedad horizontal, el PH participa de los gastos comunes según el porcentaje fijado en el reglamento. En muchos casos no hay administrador y los gastos se dividen entre vecinos a medida que surgen, por ejemplo para arreglar el pasillo o la medianera.
+
+**¿Se puede ampliar un PH?**
+Depende de dos cosas:
+
+- **El reglamento de copropiedad:** si la terraza o el patio son de uso exclusivo pero de propiedad común, ampliar puede requerir el consentimiento de los demás copropietarios.
+- **La normativa urbanística de CABA:** la obra necesita permiso y planos registrados ante el Gobierno de la Ciudad.
+
+Antes de comprar pensando en ampliar, consultá con tu escribano y con un arquitecto.
+
+**¿Se puede comprar un PH con crédito hipotecario?**
+Sí, siempre que la unidad tenga la documentación en regla. El banco va a tasar la propiedad y revisar títulos, planos y reglamento. Si hay irregularidades, el crédito puede demorarse o rechazarse.
+
+**¿Qué pasa si el PH tiene construcciones sin declarar?**
+Es uno de los riesgos más frecuentes. Las superficies no registradas pueden:
+
+- complicar la escritura,
+- trabar un crédito hipotecario,
+- dificultar la reventa,
+- obligar a regularizar planos o a modificar el reglamento.
+
+La inmobiliaria y el escribano deben verificar que lo construido coincida con lo registrado antes de firmar el boleto.
+
+**¿Cuánto cuesta escriturar?**
+Como referencia, en una compra de USD 120.000 en CABA los gastos a cargo del comprador van de ARS 7.995.350 a ARS 8.672.510 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich). Si es vivienda única, el rango baja a ARS 5.322.350 a ARS 5.999.510 por la exención de Sellos (noviembre 2026, Calculadora de gastos de escrituración de Bercovich). Podés hacer tu propio cálculo en la [calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion). Tené en cuenta que los valores son orientativos y que el monto final lo confirma tu escribano.
 
 ## Fuentes y fecha de actualización
 
-Actualizado: 2026-08-18.
+Actualizado: 2026-12-09.
 
 - [Índice m² Real (UCEMA/RE-MAX/Reporte Inmob.)](https://ucema.edu.ar/novedad/ultimo-informe-indice-metro-cuadrado-real)
 - [Zonaprop — Índice de precios](https://www.zonaprop.com.ar/noticias)
 - [Mercado Libre Inmuebles + UDESA](https://www.udesa.edu.ar)
 - [Zonaprop — Index CABA (informe mensual)](https://www.zonaprop.com.ar/blog/informe-index-zonaprop/)
 - [IDECBA — Valor del suelo / precio m² CABA](https://www.estadisticaciudad.gob.ar)
-- [https://re.bercovich.com/propiedades](https://re.bercovich.com/propiedades)
-- [https://re.bercovich.com/articulos](https://re.bercovich.com/articulos)
+- [Calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion)
+- [Propiedades en venta de Bercovich Real Estate](https://re.bercovich.com/propiedades)
+- [Más artículos de Bercovich Real Estate](https://re.bercovich.com/articulos)
