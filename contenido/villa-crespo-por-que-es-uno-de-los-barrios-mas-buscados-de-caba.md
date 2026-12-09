@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/villa-cres
 > Publicado originalmente en [https://re.bercovich.com/articulos/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba](https://re.bercovich.com/articulos/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba)
 # Villa Crespo: por qué es uno de los barrios más buscados de CABA para comprar
 
-Villa Crespo es uno de los barrios más buscados de CABA para comprar porque combina ubicación central, conexión directa con el Microcentro por la línea B de subte, una oferta gastronómica en expansión, el polo de outlets de Aguirre y Gurruchaga y una vida de barrio que se mantiene, con una relación precio-ubicación atractiva frente al vecino Palermo.
+Villa Crespo es tan buscado porque combina ubicación central, conexión directa al microcentro por el subte B, gastronomía en expansión, el polo de outlets de Aguirre y Gurruchaga y vida de barrio. Suma una relación precio-ubicación más conveniente que Palermo, con valores del m² publicados que podés comparar entre usado y a estrenar antes de comprar.
 
 ## Villa Crespo: qué tiene el barrio que lo vuelve tan buscado para comprar
 

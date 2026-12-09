@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/comision-i
 > Publicado originalmente en [https://re.bercovich.com/articulos/comision-inmobiliaria-en-buenos-aires-2026-cuanto-se-paga-y-quie](https://re.bercovich.com/articulos/comision-inmobiliaria-en-buenos-aires-2026-cuanto-se-paga-y-quie)
 # Comisión inmobiliaria en Buenos Aires 2026: cuánto se paga y quién la paga
 
-En una compraventa en la Ciudad de Buenos Aires, la comisión inmobiliaria la pagan ambas partes: comprador y vendedor abonan cada uno sus honorarios. Según la Ley 2340 de CABA se pactan libremente; como referencia, en una operación de USD 100.000 cada parte paga entre USD 3.630 y USD 4.840 con IVA incluido (noviembre 2026).
+En una compraventa en la Ciudad de Buenos Aires la comisión inmobiliaria la pagan las dos partes: el comprador abona sus honorarios y el vendedor, los suyos. Según la Ley 2340 de CABA los honorarios se pactan libremente con el corredor y se calculan sobre el precio de la operación que figura en la escritura.
 
 ## Comisión inmobiliaria en CABA: cuánto se paga en una compraventa
 
