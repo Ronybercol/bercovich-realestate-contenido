@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [departamentos-en-venta-en-arcos-1744-belgrano-caba-2026-que-se-c](contenido/departamentos-en-venta-en-arcos-1744-belgrano-caba-2026-que-se-c.md) → https://re.bercovich.com/articulos/departamentos-en-venta-en-arcos-1744-belgrano-caba-2026-que-se-c
 - [guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender](contenido/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender.md) → https://re.bercovich.com/articulos/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender
 - [ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r](contenido/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r.md) → https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r
 - [villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba](contenido/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba.md) → https://re.bercovich.com/articulos/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba
