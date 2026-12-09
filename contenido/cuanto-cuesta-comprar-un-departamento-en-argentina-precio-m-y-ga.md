@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/cuanto-cue
 > Publicado originalmente en [https://re.bercovich.com/articulos/cuanto-cuesta-comprar-un-departamento-en-argentina-precio-m-y-ga](https://re.bercovich.com/articulos/cuanto-cuesta-comprar-un-departamento-en-argentina-precio-m-y-ga)
 # Cuánto vale comprar un departamento en Argentina en 2026: precios en CABA barrio por barrio
 
-Comprar un departamento en CABA cuesta en promedio USD 2.493 por m² (octubre 2026, Zonaprop). Un monoambiente ronda los USD 111.000, un dos ambientes USD 132.000 y un tres ambientes USD 181.000. A eso se suman el impuesto de sellos del 2,7%, los honorarios del escribano y la comisión de la inmobiliaria.
+Comprar un departamento en CABA cuesta en promedio USD 2.493 por m² (octubre 2026). Un monoambiente ronda USD 111.000, un dos ambientes USD 132.000 y un tres ambientes USD 181.000. Puerto Madero es el más caro y Lugano el más económico. A eso sumá sellos del 2,7%, escribano y comisión de la inmobiliaria.
 
 ## Cuánto vale comprar un departamento en Argentina en 2026: la respuesta corta
 

@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/como-obten
 > Publicado originalmente en [https://re.bercovich.com/articulos/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta](https://re.bercovich.com/articulos/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta)
 # Cédula catastral en CABA: cómo se obtiene y cómo acelera la venta
 
-La cédula catastral se tramita ante el Catastro de la Ciudad de Buenos Aires con la dirección o la nomenclatura catastral del inmueble. Reúne la ficha técnica de la parcela: ubicación, medidas, superficie y croquis. Tenerla antes de publicar permite a la inmobiliaria y al escribano verificar que lo que se vende coincide con el registro oficial.
+La cédula catastral se tramita ante el Catastro de la Ciudad con la dirección o la nomenclatura del inmueble. Reúne la ficha técnica de la parcela: ubicación, medidas, superficie y croquis. No la confundas con el certificado, que pide el escribano antes de escriturar: la cédula sirve para preparar la venta junto a tu inmobiliaria.
 
 ## Qué es la cédula catastral y para qué sirve en CABA
 

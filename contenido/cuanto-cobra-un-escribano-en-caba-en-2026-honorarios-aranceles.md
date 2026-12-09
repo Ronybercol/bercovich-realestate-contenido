@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/cuanto-cob
 > Publicado originalmente en [https://re.bercovich.com/articulos/cuanto-cobra-un-escribano-en-caba-en-2026-honorarios-aranceles](https://re.bercovich.com/articulos/cuanto-cobra-un-escribano-en-caba-en-2026-honorarios-aranceles)
 # ¿Cuánto cobra un escribano en CABA en 2026? Honorarios, aranceles del Colegio y quién lo elige y paga
 
-En CABA, el escribano cobra según el arancel del Colegio de Escribanos de la Ciudad: un porcentaje orientativo sobre el valor de la escritura, más IVA. Ese honorario no incluye el impuesto de sellos, los certificados, la inscripción registral ni los honorarios inmobiliarios. Por eso conviene pedir siempre un presupuesto por escrito y detallado.
+En CABA el escribano cobra según el arancel del Colegio de Escribanos: un porcentaje orientativo sobre el valor de la escritura, más IVA. Ese honorario no incluye el impuesto de sellos, los certificados ni la inscripción. En una compraventa suele elegirlo y pagarlo quien compra, que debería pedir siempre un presupuesto detallado por escrito.
 
 ## Cuánto cobra un escribano en CABA en 2026
 

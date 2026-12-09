@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/valor-fisc
 > Publicado originalmente en [https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c)
 # Valor fiscal de un inmueble en CABA 2026: qué es la VFH de AGIP, cómo se calcula y para qué se usa al comprar o vender
 
-El valor fiscal de un inmueble en CABA es la Valuación Fiscal Homogénea (VFH) que fija la AGIP para cada partida. Se calcula con parámetros técnicos uniformes: superficie, categoría constructiva, antigüedad y ubicación. No surge de una negociación ni refleja el precio de mercado. Sirve de base para el ABL y como piso de referencia en el impuesto de sellos.
+El valor fiscal de un inmueble en CABA es la Valuación Fiscal Homogénea (VFH) que fija AGIP para cada partida, según superficie, categoría constructiva, antigüedad y ubicación. No es el precio de mercado ni surge de una negociación. Sirve de base para el ABL y como piso de referencia en el impuesto de sellos al comprar o vender.
 
 ## Valor fiscal de un inmueble en CABA: qué es y en qué se diferencia del valor de mercado
 

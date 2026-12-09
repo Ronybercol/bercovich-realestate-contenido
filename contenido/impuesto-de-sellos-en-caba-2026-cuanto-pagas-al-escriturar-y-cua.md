@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/impuesto-d
 > Publicado originalmente en [https://re.bercovich.com/articulos/impuesto-de-sellos-en-caba-2026-cuanto-pagas-al-escriturar-y-cua](https://re.bercovich.com/articulos/impuesto-de-sellos-en-caba-2026-cuanto-pagas-al-escriturar-y-cua)
 # Impuesto de sellos en CABA 2026: cuánto pagás al escriturar y cuánto te ahorra la exención por vivienda única
 
-En CABA, el impuesto de sellos grava la escritura de compraventa con una alícuota del 2,7 % (AGIP, junio 2026). En la práctica lo afronta el comprador y lo retiene el escribano. Si el inmueble es tu vivienda única de uso permanente, quedás exento hasta el tope de la Ley Tarifaria: en una compra de USD 120.000, eso evita pagar unos ARS 2.754.000.
+En CABA el impuesto de sellos grava la escritura de compraventa con una alícuota del 2,7 % (AGIP) y lo afronta el comprador, retenido por el escribano. Si el inmueble va a ser tu vivienda única de uso permanente, quedás exento hasta el tope de la Ley Tarifaria: en una compra de USD 120.000 eso evita pagar unos ARS 2.754.000 de sellos.
 
 ## Impuesto de sellos CABA vivienda única: cuánto pagás y cuándo estás exento
 

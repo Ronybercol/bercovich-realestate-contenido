@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/monoambien
 > Publicado originalmente en [https://re.bercovich.com/articulos/monoambiente-en-venta-en-caba-en-2026-cuanto-cuesta-el-m-por-bar](https://re.bercovich.com/articulos/monoambiente-en-venta-en-caba-en-2026-cuanto-cuesta-el-m-por-bar)
 # Monoambiente en venta en CABA en 2026: cuánto cuesta el m² por barrio y cuánto renta
 
-Un monoambiente medio en venta en CABA cuesta USD 111.000 por 40 m² (octubre 2026, Zonaprop, Index CABA). Es la tipología más accesible en valor total, pero no por metro. Su m² ronda los USD 2.775, por encima del promedio porteño de USD 2.493/m² y más caro que el de dos y tres ambientes.
+El monoambiente es la tipología más accesible de CABA en valor total, aunque su metro cuadrado resulta el más caro: cuesta más por m² que un dos o tres ambientes. En esta nota tenés el precio por barrio, la superficie de referencia y cuánto renta la tipología hoy, con su fuente y fecha.
 
 ## Monoambiente en venta en CABA: cuánto cuesta en 2026
 

@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/que-gastos
 > Publicado originalmente en [https://re.bercovich.com/articulos/que-gastos-implica-comprar-un-departamento-en-caba-y-como-calcul](https://re.bercovich.com/articulos/que-gastos-implica-comprar-un-departamento-en-caba-y-como-calcul)
 # Qué gastos tiene comprar un departamento en CABA y cómo calcularlos
 
-Comprar un departamento en CABA implica pagar Sellos, honorarios del escribano y certificados. En una compra de USD 120.000 con el dólar a ARS 1.700, los gastos del comprador van de ARS 8.227.550 a ARS 8.925.230 (4 % a 4,4 %). Si es vivienda única, quedan exentos los Sellos y bajan a ARS 5.473.550-6.171.230 (2,7 % a 3 %).
+Comprar un depto en CABA suma Sellos, honorarios del escribano y certificados: en total, los gastos del comprador rondan entre el 4 % y el 4,4 % del precio. Si es tu vivienda única de uso permanente, los Sellos quedan exentos y el costo baja al 2,7 %-3 %. Confirmá con tu escribano, antes de firmar el boleto, si encuadrás en la exención.
 
 ## Cuánto cuesta escriturar un departamento en CABA
 

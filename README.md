@@ -2,6 +2,8 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender](contenido/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender.md) → https://re.bercovich.com/articulos/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender
+- [villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba](contenido/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba.md) → https://re.bercovich.com/articulos/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba
 - [comision-inmobiliaria-en-buenos-aires-2026-cuanto-se-paga-y-quie](contenido/comision-inmobiliaria-en-buenos-aires-2026-cuanto-se-paga-y-quie.md) → https://re.bercovich.com/articulos/comision-inmobiliaria-en-buenos-aires-2026-cuanto-se-paga-y-quie
 - [departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades](contenido/departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades.md) → https://re.bercovich.com/articulos/departamentos-a-estrenar-en-caballito-2026-precio-del-m-unidades
 - [locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial](contenido/locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial.md) → https://re.bercovich.com/articulos/locales-en-venta-en-colegiales-2026-cuanto-cuesta-el-m-comercial
@@ -48,7 +50,6 @@ Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.ber
 - [ph-en-venta-en-coghlan-2026-precio-por-m-plusvalia-y-guia-de-com](contenido/ph-en-venta-en-coghlan-2026-precio-por-m-plusvalia-y-guia-de-com.md) → https://re.bercovich.com/articulos/ph-en-venta-en-coghlan-2026-precio-por-m-plusvalia-y-guia-de-com
 - [departamentos-balvanera-2026-precios-y-plusvalia](contenido/departamentos-balvanera-2026-precios-y-plusvalia.md) → https://re.bercovich.com/articulos/departamentos-balvanera-2026-precios-y-plusvalia
 - [alquiler-de-locales-en-caba-cuanto-paga-el-propietario-por-m-y-c](contenido/alquiler-de-locales-en-caba-cuanto-paga-el-propietario-por-m-y-c.md) → https://re.bercovich.com/articulos/alquiler-de-locales-en-caba-cuanto-paga-el-propietario-por-m-y-c
-- [guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender](contenido/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender.md) → https://re.bercovich.com/articulos/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender
 - [casas-en-venta-en-colegiales-2026-precios-y-guia-de-compra](contenido/casas-en-venta-en-colegiales-2026-precios-y-guia-de-compra.md) → https://re.bercovich.com/articulos/casas-en-venta-en-colegiales-2026-precios-y-guia-de-compra
 - [alquiler-local-palermo-soho-2026-precios-rentabilidad-y-estrateg](contenido/alquiler-local-palermo-soho-2026-precios-rentabilidad-y-estrateg.md) → https://re.bercovich.com/articulos/alquiler-local-palermo-soho-2026-precios-rentabilidad-y-estrateg
 - [escriturar-casa-en-caba-2026-costos-errores-comunes-y-como-evita](contenido/escriturar-casa-en-caba-2026-costos-errores-comunes-y-como-evita.md) → https://re.bercovich.com/articulos/escriturar-casa-en-caba-2026-costos-errores-comunes-y-como-evita
@@ -143,7 +144,6 @@ Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.ber
 - [como-tasar-tu-propiedad-los-factores-que-determinan-el-precio-en](contenido/como-tasar-tu-propiedad-los-factores-que-determinan-el-precio-en.md) → https://re.bercovich.com/articulos/como-tasar-tu-propiedad-los-factores-que-determinan-el-precio-en
 - [es-buen-momento-para-vender-tu-propiedad-en-caba-lo-que-muestra](contenido/es-buen-momento-para-vender-tu-propiedad-en-caba-lo-que-muestra.md) → https://re.bercovich.com/articulos/es-buen-momento-para-vender-tu-propiedad-en-caba-lo-que-muestra
 - [cuanto-cuesta-un-departamento-en-caba-en-mayo-de-2026](contenido/cuanto-cuesta-un-departamento-en-caba-en-mayo-de-2026.md) → https://re.bercovich.com/articulos/cuanto-cuesta-un-departamento-en-caba-en-mayo-de-2026
-- [villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba](contenido/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba.md) → https://re.bercovich.com/articulos/villa-crespo-por-que-es-uno-de-los-barrios-mas-buscados-de-caba
 - [precio-del-m-en-caba-mayo-2026](contenido/precio-del-m-en-caba-mayo-2026.md) → https://re.bercovich.com/articulos/precio-del-m-en-caba-mayo-2026
 - [parque-chacabuco-comprar-departamento-para-vivir-o-invertir](contenido/parque-chacabuco-comprar-departamento-para-vivir-o-invertir.md) → https://re.bercovich.com/articulos/parque-chacabuco-comprar-departamento-para-vivir-o-invertir
 - [comprar-departamento-en-recoleta-que-tener-en-cuenta-en-2026](contenido/comprar-departamento-en-recoleta-que-tener-en-cuenta-en-2026.md) → https://re.bercovich.com/articulos/comprar-departamento-en-recoleta-que-tener-en-cuenta-en-2026

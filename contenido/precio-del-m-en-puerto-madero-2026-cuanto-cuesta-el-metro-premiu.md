@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/precio-del
 > Publicado originalmente en [https://re.bercovich.com/articulos/precio-del-m-en-puerto-madero-2026-cuanto-cuesta-el-metro-premiu](https://re.bercovich.com/articulos/precio-del-m-en-puerto-madero-2026-cuanto-cuesta-el-metro-premiu)
 # Precio del m² en Puerto Madero 2026: cuánto cuesta el metro premium por tipología
 
-En 2026, el m² de un 2 ambientes usado en Puerto Madero se publicó a USD 5.805 (agosto, Estadística Ciudad sobre avisos de Argenprop), más del doble que el promedio porteño de USD 2.493/m² del Index de Zonaprop (octubre). El 1 ambiente usado marca USD 6.296, el 3 ambientes USD 5.582 y el 2 ambientes a estrenar USD 6.717.
+En Puerto Madero el m² se publica muy por encima del promedio porteño: el 2 ambientes usado ronda los USD 5.805 y el 2 ambientes a estrenar USD 6.717, según la Estadística de la Ciudad sobre avisos del mercado (agosto 2026). Es más del doble que la media de CABA.
 
 ## Precio del m² en Puerto Madero en 2026: el dato del índice de Zonaprop
 

@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/comprar-de
 > Publicado originalmente en [https://re.bercovich.com/articulos/comprar-departamento-en-puerto-madero-cuanto-cuesta-el-m-en-2026](https://re.bercovich.com/articulos/comprar-departamento-en-puerto-madero-cuanto-cuesta-el-m-en-2026)
 # Comprar departamento en Puerto Madero: cuánto cuesta el m² en 2026
 
-En octubre de 2026, un monoambiente en Puerto Madero cuesta alrededor de USD 111.000, mientras que un tres ambientes tiene un valor promedio de USD 181.000. Conozca las tipologías disponibles y los beneficios.
+En Puerto Madero, el barrio más caro de CABA, el metro cuadrado ronda los USD 2.493 (octubre 2026, Index CABA). Un monoambiente de 40 m² cuesta alrededor de USD 111.000, un dos ambientes unos USD 132.000 y un tres ambientes de 70 m² cerca de USD 181.000. Operá siempre con inmobiliaria y escribano.
 
 ## Cuánto cuesta un departamento en Puerto Madero 2026
 
