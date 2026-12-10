@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/locales-co
 > Publicado originalmente en [https://re.bercovich.com/articulos/locales-comerciales-en-caba-2026-rentabilidad-y-zonas-para-inver](https://re.bercovich.com/articulos/locales-comerciales-en-caba-2026-rentabilidad-y-zonas-para-inver)
 # Locales comerciales en CABA 2026: rentabilidad y zonas para invertir
 
-Invertir en un local comercial en CABA en 2026 puede ser una buena decisión si priorizás ubicación, flujo peatonal, rubro, contrato y riesgo de vacancia. La rentabilidad no depende solo del inmueble, sino del encastre comercial del punto. Frente al departamento, ofrece un perfil distinto de renta y riesgo.
+Sí, un local comercial en CABA puede ser buena inversión en 2026, pero la rentabilidad la define la ubicación más que el inmueble: flujo peatonal, rubro, calidad del contrato y riesgo de vacancia. Antes de comprar, revisá el tramo y el entorno con tu inmobiliaria y escribano. Frente al departamento ofrece otro perfil de renta y riesgo.
 
 ## ¿Conviene invertir en un local comercial en CABA en 2026?
 
