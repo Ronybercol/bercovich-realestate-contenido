@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend](contenido/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend.md) → https://re.bercovich.com/articulos/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend
 - [departamentos-en-pozo-en-saavedra-2026-precios-por-etapa-de-obra](contenido/departamentos-en-pozo-en-saavedra-2026-precios-por-etapa-de-obra.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-saavedra-2026-precios-por-etapa-de-obra
 - [calculadora-del-colegio-de-escribanos-de-la-ciudad-cuanto-cuesta](contenido/calculadora-del-colegio-de-escribanos-de-la-ciudad-cuanto-cuesta.md) → https://re.bercovich.com/articulos/calculadora-del-colegio-de-escribanos-de-la-ciudad-cuanto-cuesta
 - [emprendimientos-en-pozo-en-villa-urquiza-2026-precios-por-etapa](contenido/emprendimientos-en-pozo-en-villa-urquiza-2026-precios-por-etapa.md) → https://re.bercovich.com/articulos/emprendimientos-en-pozo-en-villa-urquiza-2026-precios-por-etapa
