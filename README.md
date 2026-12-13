@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de](contenido/departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de
 - [locales-comerciales-en-venta-en-caballito-2026-precio-del-m-por](contenido/locales-comerciales-en-venta-en-caballito-2026-precio-del-m-por.md) → https://re.bercovich.com/articulos/locales-comerciales-en-venta-en-caballito-2026-precio-del-m-por
 - [locales-en-venta-en-belgrano-2026-precio-del-m-por-corredor-y-re](contenido/locales-en-venta-en-belgrano-2026-precio-del-m-por-corredor-y-re.md) → https://re.bercovich.com/articulos/locales-en-venta-en-belgrano-2026-precio-del-m-por-corredor-y-re
 - [comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend](contenido/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend.md) → https://re.bercovich.com/articulos/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend
