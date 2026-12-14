@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [certificado-de-libre-deuda-de-expensas-al-vender-un-departamento](contenido/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento.md) → https://re.bercovich.com/articulos/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento
 - [catastro-caba-online-2026-como-consultar-partida-parcela-y-plano](contenido/catastro-caba-online-2026-como-consultar-partida-parcela-y-plano.md) → https://re.bercovich.com/articulos/catastro-caba-online-2026-como-consultar-partida-parcela-y-plano
 - [locales-en-venta-en-recoleta-2026-cuanto-cuesta-el-m-comercial-e](contenido/locales-en-venta-en-recoleta-2026-cuanto-cuesta-el-m-comercial-e.md) → https://re.bercovich.com/articulos/locales-en-venta-en-recoleta-2026-cuanto-cuesta-el-m-comercial-e
 - [departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de](contenido/departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-villa-crespo-2026-precios-por-etapa-de
