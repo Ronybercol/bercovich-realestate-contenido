@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/como-empre
 > Publicado originalmente en [https://re.bercovich.com/articulos/como-emprender-un-negocio-inmobiliario-en-caba-guia-paso-a-paso](https://re.bercovich.com/articulos/como-emprender-un-negocio-inmobiliario-en-caba-guia-paso-a-paso)
 # Cómo emprender un negocio inmobiliario en CABA: guía paso a paso, financiación UVA y barrios con oportunidades
 
-Emprender un negocio inmobiliario en la Ciudad de Buenos Aires implica conocer el precio medio de USD 2 484 /m², la carga impositiva del 2,7 % y la rentabilidad bruta del 5,7 % anual. Con esta información y el crédito UVA es posible planificar la inversión, elegir barrios con precios accesibles y alcanzar la recuperación del capital en alrededor de 17,5 años.
+Montar un negocio inmobiliario en CABA arranca por tres variables: el precio por metro, la carga impositiva del impuesto de sellos y la rentabilidad del alquiler. Con esos números podés usar el crédito UVA para financiar la compra, elegir barrios con precios accesibles y proyectar en cuántos años recuperás la inversión.
 
 ## Qué implica emprender negocios inmobiliarios en CABA
 
