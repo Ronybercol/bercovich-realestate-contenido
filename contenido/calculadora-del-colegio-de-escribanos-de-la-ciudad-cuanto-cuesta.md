@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/calculador
 > Publicado originalmente en [https://re.bercovich.com/articulos/calculadora-del-colegio-de-escribanos-de-la-ciudad-cuanto-cuesta](https://re.bercovich.com/articulos/calculadora-del-colegio-de-escribanos-de-la-ciudad-cuanto-cuesta)
 # Calculadora del Colegio de Escribanos de la Ciudad: cuánto cuesta escriturar un departamento en CABA en 2026 y cuánto baja con vivienda única
 
-La calculadora del Colegio de Escribanos de la Ciudad estima los gastos de escriturar en CABA: honorarios notariales según la Ley 6927, impuesto de sellos del 2,7%, aportes, certificados e inscripción registral. Si el departamento es tu vivienda única de uso permanente, podés quedar exento de sellos hasta el tope vigente de AGIP, lo que reduce bastante el total.
+Escriturar un departamento en CABA en 2026 incluye honorarios notariales según la Ley 6927, impuesto de sellos del 2,7% de AGIP, aportes, certificados e inscripción registral. Si es tu vivienda única de uso permanente, podés quedar exento de sellos hasta el tope vigente, lo que baja bastante el total. El número final lo confirma la escribanía que interviene en tu operación.
 
 ## Calculadora del Colegio de Escribanos de la Ciudad: qué calcula y cómo usarla
 

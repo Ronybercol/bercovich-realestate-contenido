@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab](contenido/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab.md) → https://re.bercovich.com/articulos/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab
 - [comision-inmobiliaria-al-vender-un-local-comercial-en-caba-2026](contenido/comision-inmobiliaria-al-vender-un-local-comercial-en-caba-2026.md) → https://re.bercovich.com/articulos/comision-inmobiliaria-al-vender-un-local-comercial-en-caba-2026
 - [certificado-de-libre-deuda-de-expensas-al-vender-un-departamento](contenido/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento.md) → https://re.bercovich.com/articulos/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento
 - [catastro-caba-online-2026-como-consultar-partida-parcela-y-plano](contenido/catastro-caba-online-2026-como-consultar-partida-parcela-y-plano.md) → https://re.bercovich.com/articulos/catastro-caba-online-2026-como-consultar-partida-parcela-y-plano
