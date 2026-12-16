@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/departamen
 > Publicado originalmente en [https://re.bercovich.com/articulos/departamentos-balvanera-2026-precios-y-plusvalia](https://re.bercovich.com/articulos/departamentos-balvanera-2026-precios-y-plusvalia)
 # Departamentos Balvanera 2026: precios y plusvalía
 
-Comprar un departamento en Balvanera en 2026 ofrece una rentabilidad bruta anual del 5,7 %, con un precio medio de USD 2 476 por m², un 11,5 % debajo del máximo histórico. La recuperación de la inversión vía alquiler toma 17,6 años. Cerrá la operación con inmobiliaria y escribano siguiendo la checklist esencial.
+¿Conviene comprar un departamento en Balvanera en 2026? Sí, con matices: la rentabilidad bruta ronda el 5,7 % anual y el m² promedio está cerca de USD 2 476, un 11,5 % por debajo del máximo histórico, así que entrás con margen. Recuperás la inversión por alquiler en unos 17,6 años. Cerrá siempre con inmobiliaria y escribano.
 
 ## Panorama del mercado de departamentos en venta en Balvanera 2026
 

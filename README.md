@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r](contenido/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r.md) → https://re.bercovich.com/articulos/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r
 - [departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s](contenido/departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s
 - [impuestos-al-comprar-un-local-comercial-en-caba-2026-sellos-iva](contenido/impuestos-al-comprar-un-local-comercial-en-caba-2026-sellos-iva.md) → https://re.bercovich.com/articulos/impuestos-al-comprar-un-local-comercial-en-caba-2026-sellos-iva
 - [cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab](contenido/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab.md) → https://re.bercovich.com/articulos/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab

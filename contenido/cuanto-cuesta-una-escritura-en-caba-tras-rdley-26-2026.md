@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/cuanto-cue
 > Publicado originalmente en [https://re.bercovich.com/articulos/cuanto-cuesta-una-escritura-en-caba-tras-rdley-26-2026](https://re.bercovich.com/articulos/cuanto-cuesta-una-escritura-en-caba-tras-rdley-26-2026)
 # ¿Cuánto sale una escritura en CABA? Gastos de escrituración 2026
 
-Para comprar una propiedad de USD 120.000 en CABA, el comprador debe reservar entre ARS 8.227.550 y ARS 8.925.230 en gastos de escritura, es decir, entre el 4 % y el 4,4 % del precio. Si es vivienda única, baja a ARS 5.473.550 a ARS 6.171.230 (2,7 % a 3 %) por la exención del impuesto de sellos.
+Al comprar en CABA, el comprador reserva cerca del 4 % al 4,4 % del precio en gastos de escrituración: honorarios del escribano, sellos, aportes e inscripción. Si el inmueble es tu vivienda única, baja a entre 2,7 % y 3 % porque queda exento del impuesto de sellos. El monto final lo confirma el escribano que interviene (noviembre 2026).
 
 ## Gastos de escritura en CABA 2026: cuánto se paga en total
 

@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/comision-i
 > Publicado originalmente en [https://re.bercovich.com/articulos/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend](https://re.bercovich.com/articulos/comision-inmobiliaria-por-venta-en-caba-2026-cuanto-paga-el-vend)
 # Comisión inmobiliaria por venta en CABA 2026: cuánto paga el vendedor de una propiedad de alto valor según la Ley 2340/5859
 
-En CABA, la comisión inmobiliaria del vendedor se rige por la Ley 2340 y su modificatoria 5859, que fijan un tope porcentual sobre el precio de venta, más IVA si el corredor está inscripto. En una venta de USD 100.000, el honorario con IVA va de USD 3.630 a USD 4.840. En alto valor el porcentaje se negocia dentro del tope legal.
+En CABA, la comisión que paga el vendedor se rige por la Ley 2340 y su modificatoria 5859, que fijan un tope porcentual sobre el precio final de escrituración, más IVA si el corredor está inscripto. En alto valor el porcentaje se negocia dentro de ese tope, siempre con inmobiliaria y escribano.
 
 ## Comisión inmobiliaria por venta en CABA: cuánto paga el vendedor en 2026
 
