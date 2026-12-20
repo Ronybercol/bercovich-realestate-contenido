@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/cuanto-cob
 > Publicado originalmente en [https://re.bercovich.com/articulos/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab](https://re.bercovich.com/articulos/cuanto-cobra-una-inmobiliaria-por-vender-un-departamento-en-cab)
 # ¿Cuánto cobra una inmobiliaria por vender un departamento en CABA en 2026?
 
-En CABA, una inmobiliaria cobra por vender un departamento entre el 3% y el 4% del precio de venta escriturado, más IVA si el corredor es responsable inscripto. En la compraventa el porcentaje se pacta libremente y cada parte, vendedor y comprador, paga su propio honorario. En una operación de USD 100.000, cada uno abona entre USD 3.630 y USD 4.840.
+Al vender un departamento en CABA, la inmobiliaria cobra entre el 3% y el 4% del precio escriturado, más IVA si el corredor es responsable inscripto. El porcentaje se pacta libremente entre las partes, y vendedor y comprador pagan cada uno su honorario. En una operación de USD 100.000, cada parte abona entre USD 3.630 y USD 4.840.
 
 ## Cuánto cobra una inmobiliaria por vender un departamento en CABA
 

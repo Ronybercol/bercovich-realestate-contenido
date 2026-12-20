@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/cuantos-sa
 > Publicado originalmente en [https://re.bercovich.com/articulos/cuantos-salarios-se-necesitan-para-comprar-un-departamento-en-c](https://re.bercovich.com/articulos/cuantos-salarios-se-necesitan-para-comprar-un-departamento-en-c)
 # ¿Cuántos salarios se necesitan para comprar un departamento en CABA en 2026? Guía comparativa por barrios
 
-En 2026 el número de salarios promedio requeridos para adquirir un departamento en la Ciudad de Buenos Aires varía entre 8 y más de 12, según el barrio y la tipología. En sectores premium como Palermo o Belgrano supera los 12 salarios, mientras que en zonas más accesibles como Caballito ronda los 8 salarios.
+Para comprar un departamento en CABA en 2026 se necesitan entre 8 y más de 12 salarios promedio, según el barrio y la tipología. En zonas premium como Palermo, Recoleta o Puerto Madero supera los 12 salarios; en barrios más accesibles como Caballito ronda los 8. El detalle completo va por barrio y tipo de inmueble.
 
 ## ¿Cuántos salarios se necesitan para comprar un departamento en CABA en 2026?
 
