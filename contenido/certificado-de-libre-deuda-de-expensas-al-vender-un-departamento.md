@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/certificad
 > Publicado originalmente en [https://re.bercovich.com/articulos/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento](https://re.bercovich.com/articulos/certificado-de-libre-deuda-de-expensas-al-vender-un-departamento)
 # Certificado de libre deuda de expensas al vender un departamento en CABA 2026: qué es, quién lo pide y cómo se tramita
 
-El certificado de libre deuda de expensas es la constancia que emite el administrador del consorcio para acreditar que el departamento no adeuda expensas ordinarias ni extraordinarias a una fecha determinada. Se pide antes de escriturar en CABA porque, en propiedad horizontal, la deuda sigue a la unidad y puede terminar alcanzando al comprador.
+El certificado de libre deuda de expensas lo emite el administrador del consorcio y acredita que la unidad no adeuda cuotas a una fecha de corte. El escribano lo exige antes de escriturar porque, en propiedad horizontal, la deuda sigue al departamento: si el vendedor dejó cuotas impagas, el consorcio puede reclamárselas al nuevo titular.
 
 ## Certificado de libre deuda de expensas: qué es y por qué se pide al vender un departamento en CABA
 
