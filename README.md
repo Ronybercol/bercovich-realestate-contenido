@@ -2,6 +2,8 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion](contenido/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion.md) → https://re.bercovich.com/articulos/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion
+- [asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand](contenido/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand.md) → https://re.bercovich.com/articulos/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand
 - [costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu](contenido/costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu.md) → https://re.bercovich.com/articulos/costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu
 - [ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r](contenido/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r.md) → https://re.bercovich.com/articulos/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r
 - [departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s](contenido/departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-colegiales-2026-cuanto-cuesta-comprar-s
