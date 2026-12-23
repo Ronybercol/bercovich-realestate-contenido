@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar](contenido/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar.md) → https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar
 - [credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso](contenido/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso.md) → https://re.bercovich.com/articulos/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso
 - [credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion](contenido/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion.md) → https://re.bercovich.com/articulos/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion
 - [asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand](contenido/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand.md) → https://re.bercovich.com/articulos/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand
@@ -86,7 +87,6 @@ Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.ber
 - [precio-del-m-en-caba-en-agosto-2026-que-barrios-lideraron-la-sub](contenido/precio-del-m-en-caba-en-agosto-2026-que-barrios-lideraron-la-sub.md) → https://re.bercovich.com/articulos/precio-del-m-en-caba-en-agosto-2026-que-barrios-lideraron-la-sub
 - [riesgos-de-comprar-en-pozo-en-argentina-auditar-fideicomiso-y-de](contenido/riesgos-de-comprar-en-pozo-en-argentina-auditar-fideicomiso-y-de.md) → https://re.bercovich.com/articulos/riesgos-de-comprar-en-pozo-en-argentina-auditar-fideicomiso-y-de
 - [cuanto-aumento-el-m-en-caba-en-2026-la-suba-real-en-dolares-barr](contenido/cuanto-aumento-el-m-en-caba-en-2026-la-suba-real-en-dolares-barr.md) → https://re.bercovich.com/articulos/cuanto-aumento-el-m-en-caba-en-2026-la-suba-real-en-dolares-barr
-- [country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar](contenido/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar.md) → https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar
 - [departamentos-en-venta-en-cabello-al-3400-palermo-botanico-2026](contenido/departamentos-en-venta-en-cabello-al-3400-palermo-botanico-2026.md) → https://re.bercovich.com/articulos/departamentos-en-venta-en-cabello-al-3400-palermo-botanico-2026
 - [locales-en-alquiler-en-capital-federal-2026-cuanto-renta-el-m-po](contenido/locales-en-alquiler-en-capital-federal-2026-cuanto-renta-el-m-po.md) → https://re.bercovich.com/articulos/locales-en-alquiler-en-capital-federal-2026-cuanto-renta-el-m-po
 - [en-que-barrios-de-caba-se-negocia-mas-el-precio-de-un-departamen](contenido/en-que-barrios-de-caba-se-negocia-mas-el-precio-de-un-departamen.md) → https://re.bercovich.com/articulos/en-que-barrios-de-caba-se-negocia-mas-el-precio-de-un-departamen

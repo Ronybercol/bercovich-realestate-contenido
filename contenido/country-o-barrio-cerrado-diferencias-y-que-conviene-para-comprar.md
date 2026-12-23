@@ -1,137 +1,160 @@
 ---
-title: "Country o barrio cerrado: diferencias y qué conviene para comprar un terreno en zona norte en 2026"
+title: "Country o barrio cerrado: diferencias y cuál conviene para comprar un terreno en Zona Norte en 2026"
 canonical: "https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar"
 category: "mercado"
-date: "2026-09-07"
+date: "2026-12-23"
 robots: "index, follow"
 source: "Bercovich Real Estate — https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar"
 ---
 
 > Publicado originalmente en [https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar](https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar)
-# Country o barrio cerrado: diferencias y qué conviene para comprar un terreno en zona norte en 2026
+# Country o barrio cerrado: diferencias y cuál conviene para comprar un terreno en Zona Norte en 2026
 
-Si comprás un terreno para construir y pensar en la reventa, el barrio cerrado suele convenir: trazado más simple, lotes más adaptables, expensas más contenidas y una demanda más amplia. El country apunta a una vida de club, reglada y con amenities, más pensada para uso recreativo o familiar que para flexibilidad y reventa.
+Si vas a vivir de forma permanente y viajás seguido a CABA, en general conviene un barrio cerrado: lotes más chicos, expensas más contenidas y mejor acceso a autopistas. Si buscás un lugar de fin de semana con mucho verde y vida deportiva, y tu presupuesto tolera expensas altas, el country es la opción natural.
 
-## Countries vs barrios cerrados diferencia: qué cambia en escala, diseño y vida cotidiana
+## Country o barrio cerrado: cuál conviene para comprar un terreno en zona norte en 2026
 
-En zona norte, **country** y **barrio cerrado** no son sinónimos: cambian la escala, el diseño y, sobre todo, la experiencia cotidiana. Si vos buscás **comprar un terreno para construir y pensar en reventa**, en general el barrio cerrado suele ofrecer más flexibilidad y una demanda más amplia; el country, en cambio, suele apuntar a una vida más club, más reglada y con un perfil de uso más recreativo o familiar.
+Si vas a vivir de forma permanente y necesitás ir seguido a CABA, en general te conviene un barrio cerrado: lotes más chicos, expensas más contenidas y mejor acceso a autopistas. Si buscás un lugar de fin de semana, mucho verde y vida deportiva, y tu presupuesto tolera expensas altas, el country es la opción natural.
+
+Esa es la respuesta corta. La larga depende de cómo vas a usar el terreno, cuánto querés gastar por mes además de la compra y qué tan lejos estás dispuesto a vivir de tu trabajo, el colegio de tus hijos o tu familia. En zona norte conviven los dos formatos, a veces sobre el mismo corredor. Por eso la decisión pasa más por tu perfil que por la ubicación.
+
+A lo largo de la nota vas a encontrar estas diferencias desarrolladas:
 
 | Aspecto | Country | Barrio cerrado |
 |---|---|---|
-| Escala | Más grande y con identidad más marcada | Más chico o de escala intermedia |
-| Trazado interno | Más jerarquizado, con áreas comunes más protagonistas | Más simple y funcional |
-| Amenities | Más presencia de club house, deporte y recreación | Amenities más acotadas |
-| Seguridad | Control de acceso y perímetros definidos | Control de acceso y perímetros definidos |
-| Densidad | Suele ser más baja | Suele ser algo más compacta |
-| Tipo de lote | Lotes más generosos y homogéneos | Lotes más variados y, a veces, más adaptables |
+| Uso típico | Fin de semana o vivienda con foco recreativo | Vivienda permanente |
+| Amenities | Amplios: club house, canchas, golf o polo en algunos casos | Básicos: seguridad, espacios verdes, a veces SUM o pileta |
+| Tamaño de lote | Generalmente más grande | Generalmente más chico |
+| Expensas | Más altas, por la infraestructura deportiva y social | Más bajas, por tener menos servicios que mantener |
+| Ubicación | Suelen estar más alejados de los accesos principales | Suelen estar más cerca de autopistas y centros urbanos |
+| Figura jurídica y reglamento | Club con normas de uso y convivencia propias | Conjunto inmobiliario con reglamento interno |
 
-La diferencia práctica está en cómo vivís el lote. En un **country**, el proyecto suele estar más condicionado por reglas internas, una imagen urbana homogénea y una oferta de servicios pensada para quedarse adentro. En un **barrio cerrado**, el trazado suele ser más simple, con menos “vida de club” y más foco en la casa como uso principal.
+Antes de elegir, tené en cuenta tres preguntas que ordenan todo lo demás:
 
-Para comprar terreno, eso importa mucho: si querés construir para uso personal y valorás amenities, el country puede calzar mejor. Si priorizás una compra más versátil, con mejor lectura de mercado para futuros compradores, el barrio cerrado suele resultar más conveniente. En ambos casos, la clave es revisar el reglamento, el masterplan y la escritura con inmobiliaria y escribano antes de avanzar.
+- **¿Vas a vivir ahí todos los días?** Si la respuesta es sí, priorizá la conectividad y el costo mensual por encima de los amenities.
+- **¿Cuánto podés pagar de expensas sin ajustar otros gastos?** El precio del lote es solo el punto de partida.
+- **¿Qué vas a usar realmente?** Pagar por una cancha de golf que no vas a pisar encarece tu inversión sin sumarte calidad de vida.
 
-## Régimen legal barrio cerrado vs country: qué mirar antes de reservar un lote
+En cualquiera de los dos casos, hacé la operación con una inmobiliaria matriculada que conozca la zona y con un escribano. Ellos te ayudan a revisar el reglamento interno, las restricciones de construcción, la situación dominial del lote y la deuda de expensas antes de firmar. Son controles clave en terrenos dentro de urbanizaciones cerradas.
 
-Antes de reservar un lote, la diferencia más importante no es estética sino jurídica: un **country** y un **barrio cerrado** pueden parecerse en la calle, pero no siempre se rigen igual. Por eso, en GBA Norte tenés que leer con lupa el reglamento del emprendimiento y no quedarte con la folletería comercial.
+## Diferencias entre country y barrio cerrado: superficie, amenities y estilo de vida
 
-### Qué revisar sí o sí
+Aunque en el lenguaje cotidiano se usen como sinónimos, country y barrio cerrado responden a lógicas distintas. Entender esas diferencias te ayuda a elegir el terreno que mejor encaja con tu forma de vivir, más allá del precio de cada lote.
 
-| Punto | Qué mirar |
-|---|---|
-| Reglamento interno | Qué podés construir, horarios, usos permitidos, mascotas, alquiler temporario y sanciones |
-| Administración o consorcio | Quién cobra expensas, cómo se toman decisiones y qué gastos quedan a cargo del propietario |
-| Reglamentación del emprendimiento | Si el proyecto está aprobado, qué etapas tiene y qué obligaciones asume cada lote |
-| Dominio del lote | Si comprás dominio perfecto, boleto, cesión u otra figura, y qué escritura vas a recibir |
-| Restricciones de uso | Servidumbres, retiros, límites de construcción, afectación común y reglitas de convivencia |
+**El country** nació como club de campo: un predio amplio, organizado alrededor de una infraestructura deportiva y social importante (canchas de golf, polo, tenis, club house, piletas). Históricamente se pensó para el fin de semana, aunque hoy muchas familias viven ahí de forma permanente. Los lotes suelen ser más grandes y las expensas reflejan el mantenimiento de esas instalaciones. Pilar concentra varios de los exponentes más tradicionales de este formato.
 
-En la práctica, el **reglamento interno** puede limitar mucho más de lo que imaginás: desde el tipo de obra que podés hacer hasta si podés usar el lote con fines recreativos o locativos. También conviene distinguir entre una **administración** centralizada y un sistema tipo consorcio, porque eso impacta en las expensas, en las mayorías para decidir y en el margen real que vas a tener como inversor.
+**El barrio cerrado** prioriza la vivienda permanente. Tiene seguridad perimetral y servicios comunes, pero con amenities más acotados: alguna cancha, un SUM, espacios verdes. Los lotes tienden a ser más chicos y la vida cotidiana se apoya más en los colegios, comercios y accesos cercanos que en el club interno. Escobar y Tigre muestran mucha oferta de este tipo, en especial sobre los ejes de Panamericana y ruta 27.
 
-Acá no alcanza con mirar el precio del lote. Tenés que verificar **qué comprás exactamente**, **qué derechos te da** y **qué restricciones arrastra**. En GBA Norte, esa revisión la hacen en conjunto la inmobiliaria que comercializa la operación y tu escribano, porque cada emprendimiento puede tener su propio encuadre contractual y registral.
+Nordelta es un caso aparte: una ciudad-pueblo integrada por múltiples barrios cerrados, con centro comercial, colegios y servicios propios, pensada desde el origen para residencia permanente.
 
-Y ojo con un punto clave: este tema **no existe como tal en CABA**. Si venís de comparar con la lógica porteña, no traslades supuestos. En barrios cerrados y countries del conurbano norte, el detalle legal del lote define tanto como la ubicación o el metraje.
-
-## Expensas country vs barrio cerrado zona norte: qué suele pesar en el costo total de tener un terreno
-
-Las expensas en un country o en un barrio cerrado suelen pesar más de lo que parece cuando mirás un lote “barato” para entrar. No te quedes solo con el valor de compra: el costo total de tener ese terreno incluye el gasto mensual de sostener seguridad, infraestructura y áreas comunes, incluso aunque todavía no hayas construido.
-
-En general, las expensas suelen concentrar estos rubros:
-
-- seguridad y control de acceso  
-- mantenimiento de calles internas, alumbrado y espacios comunes  
-- parquización, riego y limpieza  
-- administración y gastos operativos  
-- amenities y servicios compartidos, si los hay
-
-La diferencia clave está en la escala y en la oferta de servicios. Un emprendimiento más grande y con más amenities puede repartir mejor algunos costos, pero también suele tener más infraestructura que mantener. En cambio, un desarrollo más chico puede tener menos servicios, aunque con una carga proporcional alta sobre menos unidades. Por eso no alcanza con preguntar “cuánto paga el lote”; tenés que entender qué cubre esa expensa y qué gastos extraordinarios pueden aparecer.
-
-Para no subestimar el mantenimiento, revisá siempre:
-
-1. el reglamento de expensas y qué conceptos incluye  
-2. si hay obras previstas o deudas del consorcio/administración  
-3. si el lote ya está en una etapa consolidada o todavía en desarrollo  
-4. si los amenities están activos o son solo una promesa comercial  
-5. qué impacto tendría esa expensa en tu presupuesto si construís más adelante
-
-Esto es central si comprás para construir: una expensa alta puede licuar tu capacidad de obra y encarecer la tenencia desde el primer día. Y si lo comprás como inversión, no te conviene mirar solo la reventa futura del lote: también tenés que evaluar cuánto te cuesta mantenerlo inmovilizado mientras esperás una salida. En un mercado donde el precio publicado del m² en CABA está en USD 2.471/m² (julio 2026, Zonaprop — Index CABA), ese costo recurrente puede cambiar mucho la cuenta final.
-
-## Qué conviene comprar en 2026: terreno en country o en barrio cerrado según objetivo de inversión
-
-Si tu objetivo es **vivirlo con la familia**, el terreno en **country** suele pesar más por la propuesta de uso: más amenidades, mayor cohesión interna y un perfil de demanda que valora esa experiencia integral. En cambio, si priorizás **protección patrimonial y reventa futura**, muchas veces el **barrio cerrado** ofrece una base más amplia de potenciales compradores, porque suele tener una barrera de entrada más accesible y un universo de demanda más grande en zona norte. Eso no significa que uno sea “mejor” en abstracto: depende de si vos comprás para usar, preservar capital o pensar en una salida más ágil.
-
-En términos de **plusvalía**, no conviene leer el lote como si fuera un departamento. La lógica acá es más de **escasez, ubicación, calidad del masterplan y ritmo de absorción**. Para orientarte, el mercado residencial porteño venía mostrando un precio publicado de **USD 2.471/m² (julio 2026, Zonaprop — Index CABA)**, con una variación mensual de **+0,1% (julio 2026, Zonaprop — Index CABA)** y una suba interanual de **+1,3% (julio 2026, Zonaprop — Index CABA)**; aun así, eso no reemplaza el análisis puntual del lote ni de la demanda real de la zona. Si pensás en **liquidez relativa**, el barrio cerrado suele ser más fácil de recolocar por su ticket más accesible; el country, por su segmentación, puede tardar más en encontrar al comprador adecuado.
-
-| Objetivo de compra | Suele convenir más | Por qué |
+| Aspecto | Country | Barrio cerrado |
 |---|---|---|
-| Uso familiar | Country | Mejor encaje con estilo de vida y amenities |
-| Protección patrimonial | Barrio cerrado | Demanda más amplia y menor ticket de entrada |
-| Facilidad de venta futura | Barrio cerrado | Más público potencial para reventa |
-| Perfil premium / diferencial | Country | Producto más selectivo y aspiracional |
+| Tamaño de lotes | Generalmente más amplios | Generalmente más compactos |
+| Infraestructura | Deportiva y social completa (club house, golf, polo, tenis) | Básica (SUM, alguna cancha, espacios verdes) |
+| Uso original | Fin de semana, hoy también permanente | Vivienda permanente |
+| Perfil de residentes | Familias que valoran la vida de club y el deporte | Familias y parejas que buscan seguridad y rutina diaria práctica |
+| Expensas | Tienden a ser más altas por las instalaciones | Tienden a ser más moderadas |
+| Ejemplos en Zona Norte | Pilar, algunos en Escobar | Escobar, Tigre, barrios de Nordelta |
 
-**Regla práctica:** si vos buscás vivir bien y te importa la experiencia del día a día, mirá fuerte el country. Si tu foco es resguardar valor con una salida potencialmente más amplia, el barrio cerrado suele darte más flexibilidad en zona norte.
+La pregunta clave no es cuál es "mejor", sino cuál se adapta a tu rutina: si vas a usar intensamente las instalaciones deportivas o si preferís pagar solo por seguridad y espacios comunes. Antes de decidir, conviene que una inmobiliaria con experiencia en la zona te muestre reglamentos internos, estado de expensas y restricciones constructivas de cada desarrollo, y que el escribano verifique la situación dominial del lote.
 
-## Reventa y plusvalía en zona norte: cómo se comportan los terrenos en countries y barrios cerrados
+## Régimen legal: barrio cerrado vs. country tras el Código Civil y Comercial
 
-La reventa de un lote en zona norte no depende solo de si está en un country o en un barrio cerrado: depende, sobre todo, de qué tan fácil es que otro comprador lo vea como una compra ordenada y no como una apuesta. En la práctica, el terreno más líquido suele ser el que combina buena ubicación dentro del emprendimiento, servicios ya consolidados y una lectura clara de salida.
+Desde agosto de 2015, el Código Civil y Comercial de la Nación agrupa a countries, barrios cerrados, clubes de campo, parques industriales y emprendimientos similares bajo una misma figura: los **conjuntos inmobiliarios** (artículos 2073 a 2086). Para el derecho, la vieja distinción comercial entre "country" y "barrio cerrado" pierde peso. Lo que importa es cómo está constituido jurídicamente el emprendimiento donde está el lote que te interesa.
 
-### Lo que más pesa al revender un lote
+El artículo 2075 establece que estos conjuntos deben someterse a la normativa del **derecho real de propiedad horizontal especial**. Esto implica que:
 
-| Factor | Qué favorece la salida | Qué la complica |
-|---|---|---|
-| Ubicación interna | Lotes con buena orientación, frente abierto y cercanía razonable a amenities | Esquinas incómodas, perímetros muy expuestos o sectores con menor circulación |
-| Etapa de obra | Desarrollo con infraestructura terminada y reglamento claro | Obras inconclusas o promesas todavía abiertas |
-| Entorno consolidado | Barrio habitado, casas terminadas y vida cotidiana visible | Mucho lote vacío y poca ocupación real |
-| Acceso | Ingreso simple y conectividad clara | Accesos poco directos o percepción de aislamiento |
-| Expensas | Números previsibles y acordes al producto | Expensas que ensanchan el costo de tenencia y achican la demanda |
-| Marca del desarrollo | Nombre instalado y reputación de gestión | Proyecto poco conocido o con antecedentes débiles |
+- **Tu lote es una unidad funcional**, con un porcentaje sobre las partes comunes: calles, cercos perimetrales, club house, canchas y accesos.
+- **Las partes comunes no se pueden dividir** ni usar fuera de lo que establece el reglamento.
+- **Las expensas son obligatorias** y se distribuyen según ese porcentaje.
+- **Los emprendimientos anteriores al Código debían adecuarse.** Muchos se organizaron originalmente con otras figuras, como sociedades o asociaciones civiles con lotes en dominio pleno más acciones, o servidumbres. Algunos completaron la adecuación y otros todavía no, y eso puede afectar los tiempos y la forma de escriturar.
 
-En zona norte, la marca del desarrollo y el perfil de demanda influyen mucho en la reventa. Un comprador secundario suele preferir entrar en un emprendimiento que ya “se entiende” rápido: qué ofrece, cómo se vive y quién compra ahí. Si el barrio todavía está verde, la salida se vuelve más lenta porque el mercado te pide descuento por incertidumbre.
+El **reglamento de propiedad horizontal** y el **reglamento interno** definen la convivencia y tus derechos concretos. Revisá con atención:
 
-También conviene leer la reventa comparando alternativas de producto ya probadas en la zona. En CABA, el precio publicado del m² en venta fue de USD 2.471/m² (julio 2026, Zonaprop — Index CABA), con una variación mensual de +0,1% (julio 2026, Zonaprop — Index CABA) y una suba interanual de +1,3% (julio 2026, Zonaprop — Index CABA). Ese contexto sirve para no comprar un lote como si la salida fuera automática: la reventa se construye con ubicación, consolidación y demanda real, no con impulsos.
+- Restricciones de construcción: retiros, FOS/FOT, alturas, materiales y plazos para edificar.
+- Régimen de ingreso de visitas, proveedores y personal.
+- Facultades de la administración y sanciones.
+- Condiciones para alquilar o transferir la unidad, incluido un eventual derecho de admisión.
 
-## FAQ: dudas frecuentes antes de comprar un lote en country o barrio cerrado
+Antes de firmar una reserva, pedile a la **inmobiliaria** la documentación del emprendimiento: plano de subdivisión aprobado, reglamento vigente y estado de deuda de expensas. Con eso, el **escribano** puede hacer el estudio de títulos y confirmar si el lote ya está escriturable como unidad funcional, si existen gravámenes o inhibiciones y si la adecuación al régimen de propiedad horizontal especial está inscripta. Trabajar coordinadamente con ambos profesionales te permite detectar a tiempo un lote que todavía no puede escriturarse, o uno que se escritura bajo un esquema distinto al que te informaron. Así evitás comprometer dinero sobre una situación dominial que no está clara.
 
-Antes de reservar, pedí ver el reglamento, el estado de títulos, el plano de subdivisión y qué parte del terreno queda afectada a espacios comunes. En GBA Norte, la diferencia entre country y barrio cerrado no es solo de marketing: cambia la forma en que se administra, qué podés construir y cuánto terminás pagando mes a mes.
+## Expensas en country vs. barrio cerrado en zona norte: qué incluyen y de qué dependen
 
-**Preguntas frecuentes**
+Las expensas son uno de los costos que más pesan cuando comparás un country con un barrio cerrado, y conviene analizarlas antes de enamorarte de un lote. No hay cifras oficiales comparables para zona norte en la lista de fuentes disponibles, así que la única referencia confiable es la liquidación concreta de cada urbanización.
 
-| Duda | Respuesta corta |
+**Qué cubren, en general:**
+
+- **Seguridad:** guardia en accesos, rondines internos, cámaras, cerco perimetral y control de visitas. Suele ser el rubro más pesado.
+- **Mantenimiento de espacios comunes:** calles internas, iluminación, parquizado, lagunas, desagües y recolección de residuos.
+- **Amenities:** club house, canchas, pileta, gimnasio y, en algunos countries, golf o caballerizas, con su consumo y reparación.
+- **Personal:** sueldos, cargas sociales y aguinaldos de vigiladores, jardineros, administrativos y mantenimiento.
+- **Administración y gastos generales:** honorarios de la administradora, seguros, servicios y fondo de reserva.
+
+**Por qué suelen ser más altas en un country:** al tener más superficie común, infraestructura deportiva y social más amplia y más personal, el costo fijo a repartir crece. Un barrio cerrado con pocos amenities concentra el gasto en seguridad y mantenimiento básico, lo que suele traducirse en una carga menor por lote.
+
+**Factores que las hacen variar:**
+
+| Factor | Cómo impacta |
 |---|---|
-| ¿Country y barrio cerrado son lo mismo? | No. Pueden parecerse en amenities y seguridad, pero suelen tener escala, administración y encuadre legal distinto. |
-| ¿Qué define si el lote te conviene? | Tu objetivo: uso propio, resguardo patrimonial o reventa. No compres sin alinear eso con la ubicación y el reglamento. |
-| ¿Qué papeles no te pueden faltar? | Título, reglamento, plano, estado de expensas y toda la documentación que revise tu inmobiliaria junto con el escribano. |
-| ¿Las expensas pesan más que en un lote común? | Sí, porque financiás seguridad, mantenimiento y servicios del barrio. Miralas antes de ofertar. |
-| ¿Qué cambia en la compra en 2026? | El contexto de mercado sigue selectivo: en CABA el precio publicado del m² fue USD 2.471/m² (julio 2026, Zonaprop — Index CABA) y el mercado muestra movimientos acotados, así que en zona norte conviene ser más fino con ubicación, reglamento y expensas. |
-| ¿Sirve entrar si pensás en reventa? | Solo si el activo está bien ubicado, con papeles prolijos y buena demanda relativa dentro de GBA Norte. |
+| Cantidad de lotes | Más unidades permiten repartir los costos fijos |
+| Nivel de ocupación | Con lotes sin construir, el esquema de cobro puede cambiar |
+| Amenities y su escala | Golf, club house y deportes encarecen |
+| Superficie común | Más hectáreas implican más mantenimiento |
+| Paritarias del personal | Los ajustes salariales trasladan aumentos |
+| Morosidad | Si es alta, el resto termina cubriendo el déficit |
+| Obras o cuotas extraordinarias | Se suman por encima de las expensas ordinarias |
 
-Si estás por avanzar, hacelo siempre con inmobiliaria y escribano: te ordenan la lectura legal, el precio y los riesgos antes de firmar.
+**Antes de reservar**, pedile a la inmobiliaria que gestione con la administración las **últimas liquidaciones de expensas** (idealmente de varios meses), el detalle de expensas extraordinarias aprobadas o en discusión, el nivel de morosidad y el reglamento interno. También confirmá cómo se liquida un lote baldío frente a uno con casa, y pedí el certificado de libre deuda, que tu escribano va a exigir para la escritura.
+
+## Cuánto cuesta escriturar un terreno: un ejemplo con números
+
+El ejemplo más claro disponible es el de la calculadora de gastos de escrituración de Bercovich. Simula una compra de USD 120.000 en CABA, con un dólar de ARS 1.695. Tomalo como referencia orientativa: un terreno en zona norte se escritura en Provincia de Buenos Aires, donde rige otra normativa de sellos. Por eso, el número final de tu operación te lo tiene que confirmar el escribano. (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos))
+
+| Concepto (compra de USD 120.000, a cargo del comprador) | Monto | Fuente y fecha (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+|---|---|---|
+| Gastos totales de escrituración, caso general | ARS 8.204.330 a ARS 8.899.958 (4 % a 4,4 % del precio) | Noviembre 2026, Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Impuesto de sellos incluido, caso general | ARS 2.745.900 | Noviembre 2026, Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Gastos totales de escrituración, vivienda única | ARS 5.458.430 a ARS 6.154.058 (2,7 % a 3 % del precio) | Noviembre 2026, Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Impuesto de sellos, vivienda única | Exento | Noviembre 2026, Calculadora de Bercovich (Ley 6927 CABA y Colegio de Escribanos) |
+
+Esos totales agrupan varios conceptos:
+
+- **Honorarios del escribano:** cubren el estudio de títulos, la redacción de la escritura y la inscripción registral. Son tu garantía de que el lote no tenga deudas, embargos ni problemas de dominio. En un barrio cerrado o country, además, el escribano revisa el reglamento interno.
+- **Impuesto de sellos:** es el componente que más mueve el total. Como muestra la tabla, la exención por vivienda única marca la diferencia entre ambos escenarios.
+- **Aportes y certificados:** incluyen los aportes al Colegio de Escribanos y los certificados registrales obligatorios.
+- **Comisión inmobiliaria:** se suma aparte de los gastos de escrituración. Es una parte normal de una operación segura. La inmobiliaria verifica la documentación del desarrollo, coordina con la administración del barrio el libre deuda de expensas y acompaña la negociación hasta la firma.
+
+Para pasar estos montos a dólares con un valor de referencia, considerá el dólar minorista promedio vendedor: $ 1.653,81 (diciembre 2026, BCRA). Es distinto del tipo de cambio que usa la simulación.
+
+Antes de reservar un lote, pedile a tu inmobiliaria y a tu escribano un presupuesto cerrado con cada concepto desglosado. Así llegás a la escritura sin sorpresas.
+
+## Qué revisar antes de comprar un terreno en un barrio privado de zona norte
+
+Antes de señar un lote en un barrio privado de zona norte, conviene repasar punto por punto la documentación y las condiciones del emprendimiento. Muchas de las sorpresas que aparecen después de escriturar se detectan con una revisión ordenada antes de firmar.
+
+**Checklist para revisar antes de comprar:**
+
+- **Situación dominial:** verificá que quien vende sea el titular registral y que el lote no tenga embargos, inhibiciones, hipotecas ni litigios. Confirmá también si el barrio está adecuado al régimen de conjunto inmobiliario o si sigue funcionando con la estructura anterior, porque eso cambia cómo se transmite el dominio de las partes comunes.
+- **Reglamento y restricciones constructivas:** pedí el reglamento interno y el código de edificación del barrio. Ahí figuran los retiros obligatorios, los factores de ocupación, la altura máxima, los materiales admitidos y si se exige aprobación previa de los planos por parte de la comisión de arquitectura.
+- **Deuda de expensas:** solicitá a la administración un libre deuda actualizado. En estos emprendimientos la deuda suele seguir al lote, así que no alcanza con la palabra del vendedor.
+- **Aprobación municipal:** confirmá que el barrio cuente con la aprobación del municipio correspondiente y que el lote tenga plano de mensura y subdivisión registrado. Sin eso, después puede ser difícil obtener el permiso de obra.
+- **Servicios:** chequeá qué servicios están efectivamente conectados al lote (agua, cloacas o tratamiento propio, gas, electricidad, fibra) y cuáles son obras pendientes que podrían generar cuotas extraordinarias.
+- **Accesos:** recorré el trayecto en horario pico. Evaluá el estado de los caminos internos, la conexión con la autopista o con la ruta principal y si hay obras de acceso comprometidas o en curso.
+- **Plazos para construir:** algunos reglamentos fijan un plazo máximo para iniciar o terminar la obra, con multas o recargos de expensas por lote baldío. Confirmalo antes de comprar si no pensás construir enseguida.
+
+**Quién verifica cada punto.** La inmobiliaria reúne la documentación del barrio, gestiona el libre deuda con la administración y te explica el reglamento y las condiciones reales del lote. El escribano estudia los títulos, pide los informes de dominio e inhibiciones y garantiza que la escritura salga sin observaciones. Trabajar con ambos desde el boleto es lo que le da seguridad jurídica a la operación.
+
+Para estimar cuánto vas a necesitar al momento de escriturar, usá la calculadora de gastos que repasamos en la sección anterior, con el precio de tu lote y tu situación particular.
 
 ## Fuentes y fecha de actualización
 
-Actualizado: 2026-09-07.
+Actualizado: 2026-12-23.
 
 - [Índice m² Real (UCEMA/RE-MAX/Reporte Inmob.)](https://ucema.edu.ar/novedad/ultimo-informe-indice-metro-cuadrado-real)
 - [Zonaprop — Índice de precios](https://www.zonaprop.com.ar/noticias)
 - [Mercado Libre Inmuebles + UDESA](https://www.udesa.edu.ar)
 - [Zonaprop — Index CABA (informe mensual)](https://www.zonaprop.com.ar/blog/informe-index-zonaprop/)
 - [IDECBA — Valor del suelo / precio m² CABA](https://www.estadisticaciudad.gob.ar)
-- [https://re.bercovich.com/propiedades](https://re.bercovich.com/propiedades)
-- [https://re.bercovich.com/articulos](https://re.bercovich.com/articulos)
+- [Calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion)
+- [Propiedades en venta de Bercovich Real Estate](https://re.bercovich.com/propiedades)
+- [Más artículos de Bercovich Real Estate](https://re.bercovich.com/articulos)
