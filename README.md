@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso](contenido/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso.md) → https://re.bercovich.com/articulos/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso
 - [credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion](contenido/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion.md) → https://re.bercovich.com/articulos/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion
 - [asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand](contenido/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand.md) → https://re.bercovich.com/articulos/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand
 - [costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu](contenido/costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu.md) → https://re.bercovich.com/articulos/costo-de-la-escritura-de-cancelacion-de-hipoteca-en-caba-2026-qu
