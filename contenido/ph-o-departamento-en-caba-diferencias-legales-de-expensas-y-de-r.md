@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/ph-o-depar
 > Publicado originalmente en [https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r](https://re.bercovich.com/articulos/ph-o-departamento-en-caba-diferencias-legales-de-expensas-y-de-r)
 # PH o departamento en CABA: diferencias legales, de expensas y de reventa antes de comprar en 2026
 
-Un PH y un departamento son legalmente lo mismo: unidades funcionales bajo el régimen de propiedad horizontal del Código Civil y Comercial, con reglamento inscripto, partes privativas y comunes, consorcio y expensas según porcentaje. La diferencia es de tipología: el PH suele tener pocas unidades, acceso por pasillo, sin portería ni amenities y con patio o terraza propios.
+Para elegir, mirá tres cosas. Legalmente son idénticos: ambos son propiedad horizontal con reglamento inscripto, consorcio y expensas por porcentaje. Lo que cambia es la tipología y su efecto práctico. El PH suele tener pocas unidades, patio o terraza propios, menos expensas y administración informal; el departamento ofrece amenities y portería, pero costos fijos más altos. Esas diferencias pesan en la reventa.
 
 ## ¿Qué es un PH y en qué se diferencia de un departamento en CABA?
 

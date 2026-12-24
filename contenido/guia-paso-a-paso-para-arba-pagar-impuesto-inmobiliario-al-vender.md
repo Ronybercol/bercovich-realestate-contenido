@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/guia-paso-
 > Publicado originalmente en [https://re.bercovich.com/articulos/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender](https://re.bercovich.com/articulos/guia-paso-a-paso-para-arba-pagar-impuesto-inmobiliario-al-vender)
 # ¿ARBA o AGIP? Cómo pagar el impuesto inmobiliario al vender en CABA
 
-Si vendés un inmueble en la Ciudad de Buenos Aires, no pagás el impuesto inmobiliario en ARBA: lo cobra AGIP, junto con la ABL en una boleta unificada, y el libre deuda se gestiona ante ese organismo. ARBA sólo interviene en propiedades ubicadas en la provincia de Buenos Aires, como las del conurbano.
+Si vendés un inmueble en la Ciudad de Buenos Aires, el impuesto inmobiliario y la ABL los cobra AGIP, no ARBA, en una boleta unificada; ante AGIP gestionás el libre deuda que pide el escribano. ARBA sólo interviene si la propiedad está en la provincia, como en el conurbano.
 
 ## ¿ARBA o AGIP? Qué organismo cobra el impuesto inmobiliario si vendés en CABA
 

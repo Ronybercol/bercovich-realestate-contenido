@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a](contenido/departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a.md) → https://re.bercovich.com/articulos/departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a
 - [country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar](contenido/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar.md) → https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar
 - [credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso](contenido/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso.md) → https://re.bercovich.com/articulos/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso
 - [credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion](contenido/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion.md) → https://re.bercovich.com/articulos/credito-uva-vs-credito-mixto-en-caba-2026-diferencias-evolucion
