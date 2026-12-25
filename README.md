@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [cuanto-cuesta-remodelar-un-bano-en-caba-en-2026-que-define-el-pr](contenido/cuanto-cuesta-remodelar-un-bano-en-caba-en-2026-que-define-el-pr.md) → https://re.bercovich.com/articulos/cuanto-cuesta-remodelar-un-bano-en-caba-en-2026-que-define-el-pr
 - [departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a](contenido/departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a.md) → https://re.bercovich.com/articulos/departamentos-a-estrenar-en-almagro-2026-precio-del-m-unidades-a
 - [country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar](contenido/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar.md) → https://re.bercovich.com/articulos/country-o-barrio-cerrado-diferencias-y-que-conviene-para-comprar
 - [credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso](contenido/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso.md) → https://re.bercovich.com/articulos/credito-hipotecario-uva-como-se-calcula-tu-cuota-paso-a-paso
