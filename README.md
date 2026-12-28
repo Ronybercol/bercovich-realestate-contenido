@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e](contenido/arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e.md) → https://re.bercovich.com/articulos/arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e
 - [locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob](contenido/locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob.md) → https://re.bercovich.com/articulos/locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob
 - [cuanto-cuesta-remodelar-una-cocina-en-caba-en-2026-presupuesto-p](contenido/cuanto-cuesta-remodelar-una-cocina-en-caba-en-2026-presupuesto-p.md) → https://re.bercovich.com/articulos/cuanto-cuesta-remodelar-una-cocina-en-caba-en-2026-presupuesto-p
 - [departamentos-a-estrenar-en-villa-devoto-2026-precio-del-m-credi](contenido/departamentos-a-estrenar-en-villa-devoto-2026-precio-del-m-credi.md) → https://re.bercovich.com/articulos/departamentos-a-estrenar-en-villa-devoto-2026-precio-del-m-credi
