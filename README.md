@@ -2,6 +2,7 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por](contenido/venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por.md) → https://re.bercovich.com/articulos/venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por
 - [locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr](contenido/locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr.md) → https://re.bercovich.com/articulos/locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr
 - [arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e](contenido/arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e.md) → https://re.bercovich.com/articulos/arancel-notarial-2026-en-caba-como-se-calcula-el-honorario-del-e
 - [locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob](contenido/locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob.md) → https://re.bercovich.com/articulos/locales-en-venta-en-flores-2026-cuanto-cuesta-el-m-comercial-sob
