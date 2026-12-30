@@ -3,6 +3,7 @@
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
 - [valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](contenido/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c.md) → https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c
+- [costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a](contenido/costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a.md) → https://re.bercovich.com/articulos/costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a
 - [como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta](contenido/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta.md) → https://re.bercovich.com/articulos/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta
 - [venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por](contenido/venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por.md) → https://re.bercovich.com/articulos/venta-de-locales-en-villa-crespo-2026-precio-del-m-comercial-por
 - [locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr](contenido/locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr.md) → https://re.bercovich.com/articulos/locales-en-venta-en-almagro-2026-precio-del-m-comercial-por-corr
