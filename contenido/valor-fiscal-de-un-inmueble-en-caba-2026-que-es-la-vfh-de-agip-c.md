@@ -2,7 +2,7 @@
 title: "Valor fiscal de un inmueble en CABA 2026: qué es la VFH de AGIP, cómo se calcula y para qué se usa al comprar o vender"
 canonical: "https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c"
 category: "mercado"
-date: "2026-11-29"
+date: "2026-12-30"
 robots: "index, follow"
 source: "Bercovich Real Estate — https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c"
 ---
@@ -10,181 +10,201 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/valor-fisc
 > Publicado originalmente en [https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c)
 # Valor fiscal de un inmueble en CABA 2026: qué es la VFH de AGIP, cómo se calcula y para qué se usa al comprar o vender
 
-El valor fiscal de un inmueble en CABA es la Valuación Fiscal Homogénea (VFH) que fija AGIP para cada partida, según superficie, categoría constructiva, antigüedad y ubicación. No es el precio de mercado ni surge de una negociación. Sirve de base para el ABL y como piso de referencia en el impuesto de sellos al comprar o vender.
+La valuación fiscal homogénea (VFH) es el valor que la AGIP asigna a cada inmueble de CABA con un criterio uniforme, según superficie, ubicación, tipo de construcción, categoría y antigüedad. En una compraventa, el escribano la compara con el precio de escritura y los impuestos, como Sellos e ITI, se liquidan sobre el mayor de ambos.
 
-## Valor fiscal de un inmueble en CABA: qué es y en qué se diferencia del valor de mercado
+## Qué es la valuación fiscal homogénea (VFH) de AGIP en CABA
 
-El valor fiscal de un inmueble en CABA es la **Valuación Fiscal Homogénea (VFH)** que fija la Administración Gubernamental de Ingresos Públicos (AGIP) para cada partida. Se calcula con parámetros técnicos y uniformes: superficie, categoría constructiva, antigüedad y ubicación. No surge de una negociación. Se usa como base para tributos como el ABL y como piso de referencia en operaciones gravadas, por ejemplo con el impuesto de sellos.
+La **valuación fiscal homogénea (VFH)** es el valor que la AGIP asigna a cada inmueble de la Ciudad de Buenos Aires con un criterio uniforme para todas las partidas. Se usa como base mínima de impuestos como Sellos e ITI en una compraventa. No es la valuación fiscal a secas, que sirve para liquidar el ABL, ni el valor de mercado, que surge de la oferta y la demanda.
 
-### Por qué no coincide con lo que pagás
+La VFH tiene sentido porque la AGIP necesita una referencia pareja para comparar propiedades muy distintas: un monoambiente en Almagro, una casa en Villa Devoto o un piso en Puerto Madero. El organismo la calcula con parámetros objetivos, como la superficie, la ubicación, el tipo de construcción, la categoría y la antigüedad. No tiene en cuenta lo que un comprador concreto está dispuesto a pagar.
 
-La VFH es un valor administrativo. Busca tratar igual a inmuebles parecidos, no reflejar lo que un comprador está dispuesto a pagar hoy. Por eso suele quedar desfasada respecto del mercado. Las razones son estas:
+Cuando comprás o vendés, el escribano compara el precio de la escritura con la VFH. Los tributos se liquidan sobre el mayor de los dos valores. Por eso importa conocerla antes de firmar el boleto: incide directamente en el costo final de la operación. Por ejemplo, el impuesto de sellos en CABA es del 2,7%, con exención para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP).
 
-- **No mira la demanda real.** El precio de venta depende de la oferta, el estado de la unidad, la vista, las amenidades o la luminosidad. La VFH no capta esos matices.
-- **Las diferencias entre barrios son mayores en el mercado.** El m² usado de 2 ambientes publicado llega a USD 5.805 en Puerto Madero, USD 3.266 en Núñez y USD 3.118 en Palermo (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop). El promedio de la Ciudad para esa tipología es de USD 2.343 (agosto 2026, IEyC GCBA). Esas brechas responden a factores que una valuación homogénea no alcanza a reflejar.
-- **Usado y a estrenar se separan.** El m² publicado de 3 ambientes es de USD 2.160 en usados y de USD 3.349 a estrenar (agosto 2026, IEyC GCBA).
-- **Se fija en pesos y por reglas propias.** El mercado opera en dólares, con un minorista promedio de $ 1.628,21 (noviembre 2026, BCRA).
+## Las tres valuaciones, lado a lado
 
-### Tres valores distintos para un mismo inmueble
-
-| Valor | Quién lo define | Para qué sirve |
+| Concepto | Quién la define | Para qué se usa |
 |---|---|---|
-| Valuación Fiscal Homogénea | AGIP | ABL y base mínima de tributos |
-| Valor de tasación | Inmobiliaria matriculada | Fijar un precio de publicación realista |
-| Precio de escritura | Comprador y vendedor, con intervención del escribano | Base de la operación y de sus impuestos |
+| Valuación fiscal (a secas) | AGIP | Base de cálculo del ABL |
+| Valuación fiscal homogénea (VFH) | AGIP | Base mínima de Sellos e ITI en escrituras y otros actos |
+| Valor de mercado | Oferta y demanda, con tasación profesional | Precio real de compraventa |
 
-En la práctica, el escribano toma el **mayor** entre el precio pactado y la valuación fiscal para liquidar tributos como sellos, que en CABA es del 2,7 %, con exención para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP).
+## Por qué el valor de mercado suele ser otra cosa
 
-Para no pagar de más ni subvaluar tu propiedad, conviene que una inmobiliaria la tase y que el escribano verifique la VFH antes de firmar.
+El valor de mercado se mueve con el barrio, el estado del inmueble y el momento. Como referencia, el m² publicado de un 2 ambientes usado llegó a USD 5.805 en Puerto Madero, USD 3.266 en Núñez y USD 3.118 en Palermo. El promedio de CABA fue de USD 2.343 (2do. trimestre 2026, Estadística Ciudad IEyC GCBA sobre avisos de Argenprop). Ninguna valuación fiscal captura con precisión esas diferencias. (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop)
 
-## Cómo se calcula la VFH de AGIP: componentes y criterios
+Por eso conviene que una inmobiliaria matriculada tase la propiedad y que el escribano verifique la VFH vigente desde el inicio. Así definís un precio coherente y no te sorprenden los gastos al momento de escriturar.
 
-La Valuación Fiscal Homogénea (VFH) es el valor que AGIP asigna a cada partida inmobiliaria con una metodología común para toda la Ciudad. Por eso se llama "homogénea": no tasa tu departamento en particular, sino que aplica los mismos criterios a todos los inmuebles según sus características registradas en el catastro.
+## Cómo se calcula la VFH de un inmueble en CABA en 2026
 
-### Las variables que pesan
+La VFH no surge del precio que pedís en el aviso ni del que finalmente se escritura. Es un valor administrativo que AGIP calcula con una fórmula propia, combinando datos catastrales del inmueble. Por eso dos departamentos con el mismo precio de mercado pueden tener valuaciones fiscales muy distintas.
 
-AGIP combina dos grandes bloques, terreno y construcción, y cada uno depende de varios factores:
+### Las variables que pesan en la fórmula
 
-| Componente | Qué considera | Por qué importa |
-|---|---|---|
-| **Terreno** | Superficie de la parcela y su valor según la ubicación | Es la base del valor y varía mucho por zona |
-| **Superficie edificada** | Metros cubiertos y semicubiertos declarados en catastro | A más metros registrados, mayor valuación |
-| **Categoría constructiva** | Calidad de materiales, terminaciones y servicios del edificio | Una construcción de categoría alta vale más por m² |
-| **Antigüedad** | Años de la edificación, con su depreciación | Un edificio viejo se valúa por debajo de uno nuevo de igual categoría |
-| **Ubicación y zona** | Barrio, cuadra, entorno y equipamiento urbano | Explica buena parte de las diferencias entre barrios |
-
-En propiedad horizontal, la VFH de tu unidad surge de su porcentaje sobre el total del edificio. Ese porcentaje figura en el reglamento de copropiedad.
-
-### Por qué cambia tanto entre barrios
-
-Dos departamentos con los mismos metros y la misma antigüedad pueden tener valuaciones fiscales muy distintas si están en zonas diferentes. Es que el componente de ubicación refleja, con su propia lógica administrativa, el peso que tiene el barrio en el valor de la tierra. El mercado muestra esa brecha con claridad. El m² usado de 2 ambientes llega a USD 5.805 en Puerto Madero, USD 3.266 en Núñez y USD 3.118 en Palermo, frente a un promedio porteño de USD 2.343 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop).
-
-Igual, tené en cuenta que la VFH no sigue esos precios uno a uno. Es un valor administrativo que suele quedar por debajo del de mercado y que no se actualiza al ritmo de las publicaciones.
-
-### Qué conviene revisar
-
-- Que la superficie registrada coincida con la real. Las ampliaciones no declaradas generan desfasajes.
-- La categoría y la antigüedad asignadas a tu partida.
-- Que la unidad funcional esté bien identificada.
-
-Si vas a comprar o vender, pedile a tu inmobiliaria y al escribano que verifiquen estos datos antes de firmar. Cualquier inconsistencia puede afectar el cálculo de impuestos de la operación.
-
-## Dónde consultar el valor fiscal de tu propiedad en AGIP
-
-La valuación fiscal homogénea (VFH) de tu unidad figura en los registros de la Agencia Gubernamental de Ingresos Públicos (AGIP) y podés consultarla sin turno. Lo único indispensable es identificar bien el inmueble, porque en un edificio cada departamento tiene su propia partida.
-
-**Paso a paso para obtener la VFH**
-
-1. **Ubicá el número de partida.** Está impreso en la boleta de ABL (Alumbrado, Barrido y Limpieza) de la unidad, junto con el dígito verificador. Si no tenés la boleta a mano, suele figurar también en la escritura o en comprobantes de pago anteriores.
-2. **Ingresá a la web de AGIP** y buscá la sección de ABL/Inmobiliario, en la opción de consulta o reimpresión de boletas por partida.
-3. **Cargá partida y dígito verificador.** El sistema te muestra la boleta del período, donde aparece la valuación fiscal de la unidad.
-4. **Si necesitás un documento formal**, accedé con tu CUIT y Clave Ciudad y pedí la constancia de valuación o el certificado de deuda de la partida. Es el respaldo que suele pedir el escribano.
-5. **Revisá que coincidan los datos.** Controlá que la superficie, el destino (vivienda, cochera, local) y la unidad funcional sean los mismos de la escritura. Si algo no coincide, conviene resolverlo antes de publicar.
-
-**Documentación para tener lista antes de publicar con la inmobiliaria**
-
-| Documento | Para qué sirve |
+| Variable | Qué mira AGIP |
 |---|---|
-| Escritura o título de propiedad | Acredita la titularidad y permite la verificación del escribano |
-| Boletas de ABL y constancia de VFH | Sirven de base para los cálculos fiscales y muestran que no hay deuda |
-| Libre deuda de expensas | Lo exige la operación en propiedad horizontal |
-| Reglamento de copropiedad y plano | Permiten chequear la unidad funcional y la superficie |
-| Libre deuda de AySA y servicios | Evita reclamos posteriores del comprador |
-| DNI y CUIT/CUIL de los titulares | Necesarios para la reserva, el boleto y la escritura |
+| **Terreno** | Valor del suelo según la zona y la proporción de lote que le corresponde a tu unidad |
+| **Superficie edificada** | Metros cubiertos y semicubiertos registrados en Catastro, no los que figuran en el aviso |
+| **Categoría constructiva** | Calidad de materiales, terminaciones y tipología del edificio |
+| **Antigüedad** | Coeficiente de depreciación según los años de la construcción |
+| **Ubicación** | Valores zonales que reflejan la localización dentro de la Ciudad |
 
-Tener estos papeles ordenados le permite a tu inmobiliaria tasar con criterio, publicar con información verificada y coordinar con el escribano sin demoras.
+Un punto práctico: si hiciste ampliaciones o cerramientos sin declararlos, la VFH los ignora. Esa diferencia suele aparecer recién cuando el escribano pide los certificados para escriturar.
 
-La VFH también entra en los costos que analiza cada comprador. En CABA, el impuesto de sellos es del 2,7% y hay exención para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP). Por eso la documentación completa y el valor fiscal correcto agilizan la negociación desde el primer contacto.
+### Qué cambia en 2026
 
-## Para qué se usa el valor fiscal al comprar o vender: sellos, ABL y Ganancias
+La actualización de la VFH se define cada año en la normativa tributaria porteña. Para conocer el valor exacto de tu partida, consultalo directamente en el sitio de AGIP con tu número de partida o pedíselo a tu inmobiliaria o al escribano interviniente. No conviene tomar como referencia valores de años anteriores.
 
-En una compraventa en CABA, el valor fiscal (VFH) no es el precio de la operación, pero sí funciona como piso o referencia para varios tributos y aranceles. Por eso conviene conocerlo antes de firmar la reserva: te permite anticipar costos y negociar con datos.
+### Por qué no coincide con el valor de mercado
 
-| Tributo o costo | Rol del valor fiscal | Quién lo paga habitualmente |
+La brecha con los precios publicados puede ser grande. El m² usado de 2 ambientes promedió USD 2.343 en CABA (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop). En Puerto Madero llegó a USD 5.805 y en Palermo, a USD 3.118, según la misma fuente y fecha. La VFH no sigue esas oscilaciones con la misma velocidad.
+
+Esa diferencia importa en el cierre de la operación. El impuesto de sellos en CABA es del 2,7 %, con exención para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP). Se toma el mayor valor entre el precio de la operación y la valuación fiscal.
+
+Por eso, antes de firmar una reserva, pedile a tu inmobiliaria que verifique la VFH junto con el escribano. Así evitás sorpresas en los gastos de escrituración.
+
+## Cómo consultar la valuación fiscal homogénea en AGIP paso a paso
+
+Si buscaste "vfh agip", lo que necesitás es la constancia de Valuación Fiscal Homogénea que emite la Agencia Gubernamental de Ingresos Públicos de la Ciudad. Es un trámite online y gratuito, y conviene tenerla a mano antes de firmar una reserva o un boleto.
+
+**Qué datos necesitás**
+
+- **Número de partida inmobiliaria**: figura en la boleta de ABL o en la escritura. Es el dato más preciso para identificar la unidad.
+- **Dígito verificador** de la partida, que también aparece en la boleta.
+- **Domicilio completo** (calle, altura, piso y unidad) como alternativa si no tenés la partida a mano. Ante varias unidades en el mismo edificio, la partida evita confusiones.
+- **CUIT/CUIL y Clave Ciudad**, si el trámite te pide ingresar con usuario.
+
+**Paso a paso**
+
+1. Entrá al sitio oficial de AGIP y buscá la sección de trámites de Inmuebles / ABL.
+2. Elegí la opción de consulta o constancia de Valuación Fiscal Homogénea.
+3. Cargá la partida con su dígito verificador (o el domicilio, según lo que ofrezca el formulario).
+4. Verificá que la ubicación y la superficie que muestra el sistema coincidan con tu unidad.
+5. Descargá la constancia en PDF y guardala. Es el documento que suele pedir el escribano.
+
+**Para qué la vas a usar en la operación**
+
+La VFH funciona como referencia en el cálculo de impuestos de la escritura. Por ejemplo, el impuesto de sellos en CABA es del 2,7% (exento para vivienda única de uso permanente hasta el tope vigente) (junio 2026, AGIP). Por eso, la inmobiliaria y el escribano que intervienen en la compraventa la piden temprano para estimar costos sin sorpresas.
+
+**Si el valor parece incorrecto**
+
+Puede pasar que la superficie, el destino o las características registradas no coincidan con la realidad (ampliaciones no declaradas, unidades mal asignadas, errores de carga). En ese caso:
+
+- Compará con la boleta de ABL y con los planos aprobados.
+- Iniciá un reclamo o pedido de revisión ante AGIP por los canales oficiales, adjuntando la documentación de respaldo.
+- Avisale cuanto antes a tu inmobiliaria y al escribano. Si la corrección está en trámite, ellos van a evaluar cómo impacta en los plazos y en los gastos de la escritura.
+
+## Para qué se usa la VFH al comprar o vender un inmueble en CABA
+
+En una compraventa en CABA, la valuación fiscal homogénea no define el precio que pactás con la otra parte, pero sí funciona como **piso de referencia** para varios cálculos impositivos y notariales. La regla general es que, cuando un tributo se liquida sobre el valor del inmueble, se toma el **mayor** entre el precio de la operación y la VFH. Por eso conviene conocerla antes de firmar la reserva.
+
+### Dónde pesa la VFH en la operación
+
+- **Impuesto de sellos:** la alícuota en CABA es del 2,7% (junio 2026, AGIP) y se aplica sobre el mayor valor entre el precio escriturado y la valuación fiscal. Si el inmueble es tu vivienda única de uso permanente, la operación queda exenta hasta el tope vigente (junio 2026, AGIP). Ese tope se compara con la valuación, así que una VFH mal cargada puede hacerte perder la exención.
+- **Base de la escritura:** el escribano no puede consignar un precio inferior a la valuación fiscal sin que el fisco tome igualmente la VFH como base. Escriturar "por debajo" no reduce impuestos y genera observaciones.
+- **Gastos de escrituración:** honorarios notariales, aportes e informes suelen calcularse sobre la misma base, así que la VFH también incide en el total.
+
+### Cuánto cambia el número final
+
+| Compra de USD 120.000 en CABA (dólar a ARS 1.710) | Gastos a cargo del comprador | Sellos (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
 |---|---|---|
-| Impuesto de sellos porteño | Se calcula sobre el mayor valor entre el precio escriturado y la VFH. Si la valuación fiscal supera al precio, la base pasa a ser la VFH. Alícuota del 2,7 %, con exención para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP). | Se reparte entre las partes según el uso y lo pactado. En la práctica, el escribano lo liquida en la escritura. |
-| ABL (Alumbrado, Barrido y Limpieza) | La valuación fiscal es la base sobre la que AGIP determina la contribución periódica. | Hasta la posesión, el vendedor, que debe entregar el inmueble sin deuda. Después, el comprador. |
-| Ganancias / impuesto cedular | El valor fiscal sirve como referencia de control frente al precio declarado. La liquidación depende de la fecha de adquisición y de la situación del vendedor, así que consultalo con tu contador. | Vendedor. |
-| Honorarios del escribano | El arancel se calcula sobre el mayor valor entre el precio y la valuación fiscal. | Comprador, en general. |
+| Operación general | ARS 8.273.990 a ARS 8.975.774 (4% a 4,4% del precio) | ARS 2.770.200 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Vivienda única | ARS 5.503.790 a ARS 6.205.574 (2,7% a 3% del precio) | Exento (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
 
-Para dimensionar el impacto: en una compra de USD 120.000 en CABA (dólar a ARS 1.685), los gastos de escrituración a cargo del comprador van de ARS 8.157.890 a ARS 8.849.414, es decir, del 4 % al 4,4 % del precio. Ese total incluye sellos por ARS 2.729.700 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich, Ley 6927 CABA y Colegio de Escribanos).
+*(noviembre 2026, Calculadora de gastos de escrituración de Bercovich, con base en la Ley 6927 CABA y el Colegio de Escribanos; valores orientativos)*
 
-Si se trata de tu vivienda única, el rango baja a ARS 5.428.190 a ARS 6.119.714, entre el 2,7 % y el 3 % del precio, porque sellos queda exento (noviembre 2026, misma fuente). Ambos montos son orientativos.
+Podés estimar tu caso con la [calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion).
 
-Para armar tu presupuesto completo, usá la [calculadora de gastos de escrituración](/calculadora-gastos-escrituracion). Sumá también la [calculadora de comisión inmobiliaria](/calculadora-comision-inmobiliaria): los honorarios de la inmobiliaria son una parte normal de la operación. A cambio, la inmobiliaria verifica la documentación, coordina con el escribano y acompaña la negociación para que la escritura llegue sin sorpresas fiscales.
+### Por qué verificarla antes de firmar
 
-## Un ejemplo con números: cuánto pesa el valor fiscal en una operación en CABA
+Que la inmobiliaria y el escribano revisen la VFH junto con los certificados de dominio y deuda te evita sorpresas el día de la escritura: diferencias en los sellos, una exención de vivienda única que no aplica o una valuación desactualizada por una ampliación sin declarar. La inmobiliaria puede detectarlo en la etapa de reserva, cuando todavía se negocia el precio y la distribución de gastos. El escribano confirma luego la liquidación definitiva ante AGIP. Hacerlo en ese orden te da previsibilidad sobre cuánto dinero necesitás realmente para cerrar la operación.
 
-Tomá como referencia una compra de USD 120.000 en CABA, el caso que usa la calculadora de Bercovich con un dólar a ARS 1.685. Para el impuesto de sellos se toma como base **el mayor entre el precio de escritura y la valuación fiscal**. En CABA, la VFH suele quedar por debajo del valor de mercado, así que en la práctica la base termina siendo el precio pactado. Por eso el valor fiscal funciona más como **piso** que como reductor del impuesto. (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos))
+## Valor fiscal vs. valor de mercado: por qué no coinciden
 
-| Concepto | Monto | Fuente y fecha |
+La valuación fiscal homogénea es una base de cálculo tributaria, no un precio. AGIP la construye con parámetros generales (superficie, categoría constructiva, antigüedad y zona) que se actualizan por normativa, no por lo que efectivamente se paga en el mercado. Por eso es habitual que la VFH de tu departamento quede muy por debajo de lo que un comprador está dispuesto a pagar, y que dos unidades con VFH similar se vendan a valores bien distintos según el estado, la orientación, la luminosidad o el edificio.
+
+La diferencia también se explica porque el mercado inmobiliario porteño opera en dólares, mientras que la VFH se expresa en pesos y responde a criterios fiscales. Usarla como referencia para fijar el precio de venta es un error frecuente que puede llevarte a subvaluar tu propiedad.
+
+### Cómo estimar el valor de mercado
+
+Para una primera aproximación, multiplicá la superficie de tu inmueble por el precio del m² de tu barrio. Podés consultarlo en el [mapa de precio del m² por barrio](https://re.bercovich.com/precio-m2). Como referencia general:
+
+| Tipo de unidad (CABA) | m² usado | m² a estrenar |
 |---|---|---|
-| Alícuota de sellos en CABA | 2,7 % (exento para vivienda única de uso permanente hasta el tope vigente) | (junio 2026, AGIP) |
-| Gastos del comprador, compra general | ARS 8.157.890 a ARS 8.849.414 (4 % a 4,4 % del precio) | (noviembre 2026, Calculadora Bercovich – Ley 6927 CABA y Colegio de Escribanos) |
-| Sellos incluidos en ese total | ARS 2.729.700 | (noviembre 2026, Calculadora Bercovich) |
-| Gastos del comprador, vivienda única | ARS 5.428.190 a ARS 6.119.714 (2,7 % a 3 % del precio) | (noviembre 2026, Calculadora Bercovich) |
-| Sellos en vivienda única | Exento | (noviembre 2026, Calculadora Bercovich) |
-| m² usado 2 amb., promedio CABA | USD 2.343 | (agosto 2026, IEyC GCBA sobre Argenprop) |
-| m² usado 2 amb., Puerto Madero / Núñez / Palermo | USD 5.805 / USD 3.266 / USD 3.118 | (agosto 2026, IEyC GCBA sobre Argenprop) |
-| m² a estrenar 2 amb., promedio CABA | USD 3.215 | (agosto 2026, IEyC GCBA sobre Argenprop) |
+| 1 ambiente | USD 2.561 | USD 3.105 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop) |
+| 2 ambientes | USD 2.343 | USD 3.215 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop) |
+| 3 ambientes | USD 2.160 | USD 3.349 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop) |
 
-**Qué te dice la tabla:**
+*Precios promedio publicados, 2do. trimestre de 2026 (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop).*
 
-- **La exención pesa.** La diferencia entre ambos escenarios es justamente el componente de sellos. Si calificás como vivienda única y el monto entra en el tope, tu costo de escrituración baja de forma visible.
-- **El precio del m² define la base, no la VFH.** Con los mismos USD 120.000 comprás bastante menos superficie en Puerto Madero que en el promedio de la Ciudad. Aun así, los sellos se calculan sobre el precio escriturado mientras este supere la valuación fiscal, sin importar el barrio. (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos))
-- **Las cifras son orientativas.** Los rangos de la calculadora dependen de honorarios notariales, certificados y del tipo de cambio aplicado. El dólar minorista promedio vendedor fue de $ 1.628,21 (noviembre 2026, BCRA), distinto del usado en la simulación.
+El barrio pesa mucho. En 2 ambientes usados, Puerto Madero promedia USD 5.805/m², Núñez USD 3.266/m² y Palermo USD 3.118/m² (agosto 2026, Estadística Ciudad (IEyC GCBA) sobre avisos de Argenprop). Tené en cuenta que son precios de publicación, no de cierre. Sirven para orientarte, no para definir el valor final.
 
-Antes de firmar el boleto, pedile a tu inmobiliaria y al escribano un presupuesto con tu VFH real y tu situación de vivienda única. Así vas a saber cuál es tu base imponible y cuánto vas a necesitar el día de la escritura.
+### La tasación profesional, la referencia que cuenta
 
-## Qué conviene revisar antes de escriturar si el valor fiscal está desactualizado
+El valor que realmente debés usar para salir a vender (o para evaluar una oferta si comprás) es la **tasación de una inmobiliaria**. Un tasador matriculado compara operaciones concretas de la zona, revisa el estado del inmueble, la documentación y las expensas, y te da un rango de precio competitivo. Con esa tasación, la inmobiliaria define la estrategia de comercialización y el escribano interviene luego en la escritura, donde la VFH vuelve a aparecer, pero solo como base de cálculo de impuestos.
 
-Cuando la valuación fiscal homogénea (VFH) no refleja lo que realmente existe, el problema no es solo impositivo: puede trabar la escritura o generar reclamos posteriores. Antes de firmar, vendedor y comprador tienen que revisar que lo que figura en AGIP coincida con lo construido y con lo que dice el título.
+## Un ejemplo con números: VFH, escritura y comisión en una compraventa en CABA
 
-## Los puntos que conviene chequear
+Para aterrizar lo anterior, tomamos un caso de la Calculadora de gastos de escrituración de Bercovich: un comprador adquiere en CABA un departamento usado de USD 120.000, con inmobiliaria y escribano. La tabla muestra qué se calcula en cada etapa y de dónde sale cada dato. (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos))
 
-- **Mejoras no declaradas.** Ampliaciones, cerramientos de balcón, un quincho o un ambiente sumado en la terraza que nunca se registraron hacen que la VFH quede por debajo de la realidad. Si sos vendedor, lo prudente es regularizar los planos y presentar la declaración ante AGIP. Si no, el comprador hereda la deuda potencial y el riesgo de un reajuste retroactivo del ABL.
-- **Diferencias de superficie.** Compará los metros del título, el plano de mensura o de propiedad horizontal y la partida de AGIP. Una discrepancia puede afectar la base de sellos y también la descripción del inmueble en la escritura.
-- **Valuación que te parece excesiva.** Si considerás que la VFH sobrevalúa la propiedad, por ejemplo por la categoría constructiva o el estado de conservación, podés iniciar un reclamo de revisión ante AGIP con la documentación respaldatoria. No conviene esperar al día de la firma, porque estos trámites tienen sus propios plazos.
-- **Deudas de ABL.** Pedí el certificado de libre deuda actualizado. Un reajuste por mejoras detectadas puede aparecer como deuda nueva.
+| Concepto | Valor del caso | Fuente y fecha |
+|---|---|---|
+| Precio de compra | USD 120.000 | Calculadora de gastos de escrituración de Bercovich (noviembre 2026) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Tipo de cambio usado | ARS 1.710 por dólar | Calculadora de gastos de escrituración de Bercovich (noviembre 2026) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Valuación fiscal homogénea (VFH) | La de tu partida, según la consulta en AGIP | AGIP, al momento de la operación |
+| Alícuota de Sellos | 2,7 % (exento para vivienda única de uso permanente hasta el tope vigente) | AGIP (junio 2026) (junio 2026, AGIP) |
+| Sellos, caso general | ARS 2.770.200 | Calculadora de Bercovich, Ley 6927 CABA (noviembre 2026) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Gastos de escrituración del comprador, caso general | ARS 8.273.990 a ARS 8.975.774 (4 % a 4,4 % del precio), orientativo | Calculadora de Bercovich, Ley 6927 CABA y Colegio de Escribanos (noviembre 2026) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Sellos, vivienda única | Exento | Calculadora de Bercovich, Ley 6927 CABA (noviembre 2026) |
+| Gastos de escrituración del comprador, vivienda única | ARS 5.503.790 a ARS 6.205.574 (2,7 % a 3 % del precio), orientativo | Calculadora de Bercovich, Ley 6927 CABA y Colegio de Escribanos (noviembre 2026) (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Comisión inmobiliaria | Según el acuerdo con la inmobiliaria | [Calculadora de comisión inmobiliaria de Bercovich](https://re.bercovich.com/herramientas/comision-inmobiliaria) |
 
-## Por qué la validación la hacen la inmobiliaria y el escribano
+**Cómo leer el caso:**
 
-Este cruce de datos no se improvisa. La inmobiliaria matriculada reúne la documentación desde el inicio: título, planos, partida y estado de deuda. Así detecta inconsistencias antes de la reserva y negocia con ambas partes cómo resolverlas. El escribano del Colegio de Escribanos de la Ciudad pide los certificados registrales y de AGIP, controla que la descripción del inmueble sea correcta y liquida los impuestos sobre la base que corresponda.
+- **La VFH es el piso de referencia.** El escribano compara la valuación fiscal de AGIP con el precio escriturado y toma el mayor como base para los impuestos. Por eso conviene que la consultes antes de firmar la reserva.
+- **La vivienda única cambia el número final.** En este ejemplo, la exención de Sellos explica casi toda la diferencia entre los dos rangos de gastos. El escribano verifica si encuadrás y si el precio queda dentro del tope vigente.
+- **La comisión forma parte del presupuesto desde el inicio.** Cubre la tasación, la verificación documental, la negociación y la coordinación con la escribanía hasta la firma. Para estimarla según el precio y tu rol en la operación, usá la [calculadora de comisión inmobiliaria](https://re.bercovich.com/herramientas/comision-inmobiliaria) y sumala a los gastos de escritura.
 
-Esa base pesa en el bolsillo. Por ejemplo, el impuesto de sellos en CABA es del 2,7%, exento para vivienda única de uso permanente hasta el tope vigente (junio 2026, AGIP). En una compra de USD 120.000, los sellos representan ARS 2.729.700 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)). Con datos mal cargados, esa liquidación puede salir mal y terminar en reclamos posteriores. Por eso, cuanto antes intervengan la inmobiliaria y el escribano, más ordenada llega la operación a la firma.
+Con estos tres componentes (VFH, escritura y comisión) llegás a la firma sabiendo cuánto dinero necesitás en total, más allá del precio publicado.
 
-## Preguntas frecuentes sobre el valor fiscal de un inmueble en CABA
+## Preguntas frecuentes sobre la valuación fiscal en CABA
 
-No hay una actualización automática que puedas dar por sentada. La VFH la fija AGIP y se modifica según los criterios que defina la normativa tributaria de cada período. Por eso conviene consultarla en el momento de la operación y no usar un dato viejo de una boleta anterior.
+Es el valor que el Gobierno porteño le asigna a cada inmueble a efectos tributarios. Lo determina la Agencia de Recaudación (AGIP) y sirve como base para calcular impuestos y tasas vinculados a la propiedad, como el ABL. No refleja el precio al que podés vender o comprar: es un parámetro administrativo.
 
-**¿Se puede escriturar por debajo de la VFH?**
-Podés pactar el precio que acuerden las partes, pero para los impuestos que se calculan sobre la base imponible se toma el mayor valor entre el precio declarado y la valuación fiscal. En la práctica, escriturar por debajo de la VFH no reduce la base de cálculo. El escribano lo verifica antes de la firma, y la inmobiliaria te ayuda a que el precio pactado y la documentación estén alineados desde la reserva.
+**¿Qué significa "VFH"?**
+VFH son las siglas de **Valuación Fiscal Homogénea**. Es la valuación que AGIP usa como referencia mínima en operaciones como la compraventa. El término "homogénea" alude a que se calcula con criterios uniformes para todos los inmuebles de la Ciudad.
 
-**¿Qué pasa con sellos si es mi vivienda única?**
-El impuesto de sellos en CABA es del 2,7 %. Si se trata de vivienda única de uso permanente, la operación queda exenta hasta el tope vigente (junio 2026, AGIP). Si el valor supera ese tope, se tributa sobre el excedente. La diferencia es concreta:
+**¿La valuación fiscal de AGIP es lo mismo que la VFH?**
+En la práctica, cuando alguien busca "valuación fiscal AGIP" suele referirse a la VFH, porque es el dato que pide el escribano al preparar la escritura. Conviene que confirmes con tu escribano qué valor corresponde usar en tu operación puntual.
+
+**¿Cómo sé la valuación fiscal de mi inmueble en CABA?**
+La consultás en el sitio de AGIP con la partida del inmueble. Tené a mano la boleta de ABL, donde figura ese dato.
+
+**¿Por qué importa la VFH en 2026 si ya acordé un precio?**
+Porque el impuesto de sellos se liquida sobre el mayor valor entre el precio de la escritura y la VFH. La alícuota de sellos es del 2,7 % (junio 2026, AGIP), con exención para vivienda única de uso permanente hasta el tope vigente. Esa exención cambia mucho el número final:
 
 | Compra de USD 120.000 en CABA | Gastos del comprador | Sellos (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
 |---|---|---|
-| Sin beneficio | ARS 8.157.890 a ARS 8.849.414 (4 % a 4,4 %) | ARS 2.729.700 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
-| Vivienda única | ARS 5.428.190 a ARS 6.119.714 (2,7 % a 3 %) | Exento (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Caso general | ARS 8.273.990 a ARS 8.975.774 (4 % a 4,4 %) | ARS 2.770.200 (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
+| Vivienda única | ARS 5.503.790 a ARS 6.205.574 (2,7 % a 3 %) | Exento (noviembre 2026, Calculadora de gastos de escrituración de Bercovich (Ley 6927 CABA y Colegio de Escribanos)) |
 
-*(noviembre 2026, Calculadora de gastos de escrituración de Bercovich, Ley 6927 CABA y Colegio de Escribanos; dólar a ARS 1.685)*
+*(noviembre 2026, Calculadora de gastos de escrituración de Bercovich, Ley 6927 CABA y Colegio de Escribanos; dólar a ARS 1.710)*
 
-**¿Cómo afecta al ABL?**
-El ABL se liquida sobre la valuación fiscal. Si la VFH cambia, la boleta acompaña ese cambio. Antes de comprar, pedí las últimas boletas y el libre deuda: así sabés cuánto vas a pagar por mes y confirmás que no hay saldos pendientes.
+**¿La VFH me sirve para saber cuánto vale mi departamento?**
+No. Para estimar el valor de mercado necesitás una tasación profesional hecha por una inmobiliaria, que considere ubicación, estado y comparables de la zona.
 
-**Calculá tus gastos antes de firmar**
-Para tener una referencia de tu caso, usá la [calculadora de gastos de escrituración](#) de Bercovich. Los valores son orientativos y el monto final lo confirma el escribano interviniente. Si estás buscando dónde mudarte o invertir, revisá el stock de propiedades de Bercovich: nuestro equipo te acompaña con la tasación, la documentación y la coordinación con la escribanía hasta la firma.
+### Hacé tu propio cálculo
+
+Si estás por comprar o vender, cargá tus datos en la [calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion) y obtené una estimación de sellos, honorarios del escribano y demás costos. Tené en cuenta que los valores son **orientativos**. El monto definitivo lo confirman tu escribano y tu inmobiliaria al cerrar la operación.
 
 ## Fuentes y fecha de actualización
 
-Actualizado: 2026-11-29.
+Actualizado: 2026-12-30.
 
-- [ARCA (ex AFIP) — ITI / Ganancias / Bienes Personales](https://www.arca.gob.ar)
-- [AGIP (CABA) — ABL / valuación / Sellos](https://www.agip.gob.ar)
-- [Registro de la Propiedad Inmueble (DNRPI)](https://www.dnrpi.jus.gob.ar)
-- [InfoLEG / SAIJ](https://www.infoleg.gob.ar)
-- [Código Urbanístico CABA](https://www.buenosaires.gob.ar)
+- [Colegio de Escribanos CABA — Escrituras](https://www.colegio-escribanos.org.ar/category/estadisticas-de-escrituras/)
+- [Índice m² Real (UCEMA/RE-MAX/Reporte Inmob.)](https://ucema.edu.ar/novedad/ultimo-informe-indice-metro-cuadrado-real)
+- [Zonaprop — Índice de precios](https://www.zonaprop.com.ar/noticias)
+- [Zonaprop — Index CABA (informe mensual)](https://www.zonaprop.com.ar/blog/informe-index-zonaprop/)
+- [Mercado Libre Inmuebles + UDESA](https://www.udesa.edu.ar)
 - [Calculadora de gastos de escrituración](https://re.bercovich.com/herramientas/gastos-de-escrituracion)
 - [Calculadora de comisión inmobiliaria](https://re.bercovich.com/herramientas/comision-inmobiliaria)
 - [Precio del m² por barrio](https://re.bercovich.com/precio-m2)

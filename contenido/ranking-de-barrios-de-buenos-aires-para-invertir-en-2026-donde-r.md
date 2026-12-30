@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/ranking-de
 > Publicado originalmente en [https://re.bercovich.com/articulos/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r](https://re.bercovich.com/articulos/ranking-de-barrios-de-buenos-aires-para-invertir-en-2026-donde-r)
 # Ranking de barrios de Buenos Aires para invertir en 2026: dónde rinde más el alquiler y dónde está el m² más caro de CABA
 
-El ranking de barrios de Buenos Aires para inversión en 2026 muestra un mercado moderado. El m² publicado en CABA promedia USD 2.493 y la renta bruta 5,74% anual (octubre 2026, Zonaprop — Index CABA). Puerto Madero, Núñez y Palermo tienen el m² más caro y suelen rendir menos por alquiler que los barrios de m² accesible.
+Los barrios de m² más accesible suelen rendir más por alquiler que los premium. Puerto Madero, Núñez y Palermo tienen el m² más caro de CABA y una renta bruta más baja, mientras zonas de ticket menor ofrecen mejor renta anual. Para elegir, conviene tasar con una inmobiliaria matriculada antes de comprar.
 
 El ranking de barrios de Buenos Aires para inversión en 2026 muestra un mercado moderado. El m² publicado en CABA promedia USD 2.493 y la renta bruta 5,74% anual (octubre 2026, Zonaprop — Index CABA). Puerto Madero, Núñez y Palermo tienen el m² más caro y suelen rendir menos por alquiler que los barrios de m² accesible.
 
