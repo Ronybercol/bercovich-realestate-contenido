@@ -2,6 +2,8 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred](contenido/locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred.md) → https://re.bercovich.com/articulos/locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred
+- [departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por](contenido/departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por
 - [valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](contenido/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c.md) → https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c
 - [costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a](contenido/costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a.md) → https://re.bercovich.com/articulos/costo-de-mudanza-al-comprar-un-departamento-en-caba-guia-paso-a
 - [como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta](contenido/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta.md) → https://re.bercovich.com/articulos/como-obtener-la-cedula-catastral-en-caba-y-acelerar-la-venta
