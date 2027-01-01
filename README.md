@@ -2,6 +2,8 @@
 
 Mercado inmobiliario de Buenos Aires. Canonical de cada pieza → https://re.bercovich.com.
 
+- [comprar-departamento-en-playa-del-carmen-o-invertir-en-caba-en-2](contenido/comprar-departamento-en-playa-del-carmen-o-invertir-en-caba-en-2.md) → https://re.bercovich.com/articulos/comprar-departamento-en-playa-del-carmen-o-invertir-en-caba-en-2
+- [vender-un-local-comercial-con-inquilino-en-caba-2026-como-se-ven](contenido/vender-un-local-comercial-con-inquilino-en-caba-2026-como-se-ven.md) → https://re.bercovich.com/articulos/vender-un-local-comercial-con-inquilino-en-caba-2026-como-se-ven
 - [locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred](contenido/locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred.md) → https://re.bercovich.com/articulos/locales-en-venta-en-nunez-2026-precio-del-m-comercial-por-corred
 - [departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por](contenido/departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por.md) → https://re.bercovich.com/articulos/departamentos-en-pozo-en-almagro-2026-cuanto-cuesta-comprar-por
 - [valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c](contenido/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c.md) → https://re.bercovich.com/articulos/valor-fiscal-de-un-inmueble-en-caba-2026-que-es-la-vfh-de-agip-c

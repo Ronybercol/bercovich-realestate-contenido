@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/departamen
 > Publicado originalmente en [https://re.bercovich.com/articulos/departamentos-en-pozo-en-saavedra-2026-precios-por-etapa-de-obra](https://re.bercovich.com/articulos/departamentos-en-pozo-en-saavedra-2026-precios-por-etapa-de-obra)
 # Departamentos en pozo en Saavedra 2026: precios por etapa de obra y por qué el barrio concentra lanzamientos
 
-Comprar en pozo en Saavedra cuesta menos cuanto antes se entra: el pozo ofrece el valor más bajo, la estructura un escalón intermedio, las terminaciones un precio cercano al de mercado y el a estrenar marca el techo. Como referencia, el m² a estrenar de 2 ambientes ronda USD 3.387, frente a USD 2.888 del usado.
+En Saavedra, cuanto antes entrás, menos pagás. El pozo marca el valor más bajo de la curva; la estructura es un escalón intermedio; las terminaciones se acercan al precio de mercado y el a estrenar fija el techo del barrio. El descuento compensa el tiempo de espera y el riesgo de obra, que baja a medida que el edificio avanza.
 
 ## Departamentos en pozo en Saavedra: cuánto cuesta comprar en 2026 según la etapa de obra
 

@@ -10,7 +10,7 @@ source: "Bercovich Real Estate — https://re.bercovich.com/articulos/asentimien
 > Publicado originalmente en [https://re.bercovich.com/articulos/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand](https://re.bercovich.com/articulos/asentimiento-conyugal-para-vender-un-inmueble-en-caba-2026-cuand)
 # Asentimiento conyugal para vender un inmueble en CABA 2026: cuándo es obligatorio, cómo se da ante el escribano y qué pasa si falta
 
-El asentimiento conyugal es la conformidad expresa del cónyuge para que la venta de un inmueble sea válida. Es obligatorio si se vende la vivienda familiar, en cualquier régimen patrimonial y aunque sea un bien propio (art. 456 CCyC), o un bien ganancial registrable bajo comunidad (art. 470 CCyC). El cónyuge no pasa a ser vendedor: solo presta conformidad.
+Si estás casado y vendés un inmueble en CABA, necesitás el asentimiento conyugal cuando se trata de la vivienda familiar, en cualquier régimen patrimonial y aunque sea un bien propio (art. 456), o de un bien ganancial registrable bajo comunidad (art. 470). Tu cónyuge no pasa a ser vendedor: solo presta conformidad ante el escribano.
 
 ## Asentimiento conyugal en la venta de inmuebles: qué es y cuándo lo exige el Código Civil y Comercial
 
